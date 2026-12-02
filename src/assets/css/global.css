@@ -3048,19 +3048,12 @@ a.c-home-list__link:hover .c-home-list__title {
   }
 }
 
+/* GOV.UK topic-list pattern: a top rule, a link, and a description. No fill, accent border, or rounded corners. */
 .c-topic-card {
   position: relative;
-  background: var(--color-surface-alt);
-  border-left: 3px solid var(--coral-500);
-  border-radius: var(--radius-md);
-  padding: var(--space-lg);
-  transition: background var(--transition-sm) ease;
+  border-top: 1px solid var(--color-ink-faint);
+  padding-block-start: var(--space-md);
 }
-
-.c-topic-card:hover {
-  background: var(--color-ink-faint);
-}
-
 
 .c-topic-card__name {
   font-family: var(--font-family-heading);
@@ -3073,6 +3066,12 @@ a.c-home-list__link:hover .c-home-list__title {
 .c-topic-card__name a {
   color: inherit;
   text-decoration: none;
+}
+
+.c-topic-card:hover .c-topic-card__name a,
+.c-topic-card__name a:focus-visible {
+  color: var(--color-link);
+  text-decoration: underline;
 }
 
 /* Stretch the link to cover the card */
@@ -3096,128 +3095,190 @@ a.c-home-list__link:hover .c-home-list__title {
 }
 
 /* ---------------------- */
-/* # Lab List & Card      */
+/* # Filter               */
 
-.c-lab-list {
+/* Single-select tag filter: square toggle buttons with aria-pressed. */
+.c-filter {
+  margin-block-end: var(--space-xl);
+}
+
+.c-filter[hidden] {
+  display: none;
+}
+
+.c-filter__label {
+  font-family: var(--font-family-ui);
+  font-size: var(--font-sm);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--color-text-weak);
+  margin: 0 0 var(--space-sm);
+}
+
+.c-filter__options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.c-filter__option {
+  min-height: 44px;
+  padding: 0 var(--space-md);
+  font-family: var(--font-family-body);
+  font-size: var(--font-sm);
+  color: var(--color-text);
+  background: transparent;
+  border: 1px solid var(--color-ink-weakest);
+  border-radius: 0;
+  cursor: pointer;
+  transition: border-color var(--transition-sm) ease, background var(--transition-sm) ease;
+}
+
+.c-filter__option:hover {
+  border-color: var(--color-ink);
+}
+
+.c-filter__option[aria-pressed="true"] {
+  color: var(--color-ink-reverse);
+  background: var(--color-ink);
+  border-color: var(--color-ink);
+}
+
+.c-filter__option:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+.c-filter__status {
+  font-size: var(--font-sm);
+  color: var(--color-text-weakest);
+  margin: var(--space-sm) 0 0;
+}
+
+/* ---------------------- */
+/* # Collection           */
+
+/* U.S. Web Design System Collection pattern: items separated by hairline rules, each with a thumbnail, heading,
+   description, metadata, and tags. No card fill, accent border, or rounded corners. */
+.c-collection {
   list-style: none;
   margin: 0;
   padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-xl);
+  border-top: 1px solid var(--color-ink-faint);
 }
 
-.c-lab-card {
+.c-collection__item {
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 4fr);
-  align-items: center;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: start;
   gap: var(--space-xl);
-  padding: var(--space-lg);
-  background: var(--color-surface-alt);
-  border-left: 3px solid var(--coral-500);
-  border-radius: var(--radius-md);
+  padding-block: var(--space-xl);
+  border-bottom: 1px solid var(--color-ink-faint);
 }
 
-.c-lab-card__media {
+.c-collection__item[hidden] {
+  display: none;
+}
+
+.c-collection__media {
   display: block;
-  overflow: hidden;
-  border-radius: var(--radius-sm);
-  box-shadow: var(--shadow-sm);
   line-height: 0;
+  border: 1px solid var(--color-ink-faint);
 }
 
-.c-lab-card__media img {
+.c-collection__media img {
   display: block;
   margin: 0;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
-  transition: transform var(--transition-md) ease;
 }
 
-.c-lab-card:hover .c-lab-card__media img {
-  transform: scale(1.02);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .c-lab-card__media img {
-    transition: none;
-  }
-
-  .c-lab-card:hover .c-lab-card__media img {
-    transform: none;
-  }
-}
-
-.c-lab-card__body {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-sm);
-}
-
-.c-lab-card__kind {
-  font-family: var(--font-family-mono);
-  font-size: var(--font-sm);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--color-text-weakest);
-  margin: 0;
-}
-
-.c-lab-card__title {
+.c-collection__heading {
   font-family: var(--font-family-heading);
   font-size: var(--font-xl);
   font-weight: 700;
   line-height: 1.2;
-  margin: 0;
+  margin: 0 0 var(--space-sm);
 }
 
-.c-lab-card__title a {
+.c-collection__heading a {
   color: var(--color-text);
   text-decoration: none;
 }
 
-.c-lab-card__title a:hover,
-.c-lab-card__title a:focus-visible {
+.c-collection__item:hover .c-collection__heading a,
+.c-collection__heading a:focus-visible {
   color: var(--color-link);
   text-decoration: underline;
 }
 
-.c-lab-card__description {
+.c-collection__description {
   font-size: var(--font-md);
   line-height: 1.5;
-  color: var(--color-text-weak);
-  margin: 0;
+  color: var(--color-text);
+  margin: 0 0 var(--space-md);
 }
 
-.c-lab-card__byline {
+.c-collection__meta,
+.c-collection__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
   font-size: var(--font-sm);
-  color: var(--color-text-weakest);
-  margin: 0;
 }
 
-.c-lab-card__byline[hidden] {
+.c-collection__meta {
+  gap: var(--space-xs) 0;
+  color: var(--color-text-weak);
+  margin: 0 0 var(--space-xs);
+}
+
+.c-collection__meta li[hidden] {
   display: none;
 }
 
-.c-lab-card__links {
+.c-collection__meta li + li::before {
+  content: "·";
+  margin-inline: var(--space-sm);
+  color: var(--color-text-weakest);
+}
+
+.c-collection__tags {
+  gap: var(--space-xs) var(--space-md);
+  margin: 0 0 var(--space-md);
+}
+
+.c-collection__tags a {
+  color: var(--color-link);
+  text-decoration: none;
+}
+
+.c-collection__tags a:hover,
+.c-collection__tags a:focus-visible {
+  color: var(--color-hover);
+  text-decoration: underline;
+}
+
+.c-collection__links {
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-sm) var(--space-lg);
   font-size: var(--font-sm);
-  margin: var(--space-sm) 0 0;
+  margin: 0;
 }
 
-.c-lab-card__cta {
+.c-collection__cta {
   font-weight: 700;
 }
 
 @media (max-width: 768px) {
-  .c-lab-card {
+  .c-collection__item {
     grid-template-columns: 1fr;
     gap: var(--space-md);
-    padding: var(--space-md);
   }
 }
 

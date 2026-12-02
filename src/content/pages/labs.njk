@@ -17,24 +17,47 @@ permalink: /labs/
         <p class="c-archive-header__description">Experiments, prototypes, and things I'm building with AI.</p>
       </header>
 
-      <ul class="c-lab-list">
-        {% for lab in labs %}
-          <li class="c-lab-card">
-            <a class="c-lab-card__media" href="{{ lab.url }}" tabindex="-1" aria-hidden="true">
+      {# The filter needs JavaScript, so it stays hidden until the script runs. #}
+      {% if labs.tags.length > 1 %}
+        <div class="c-filter" data-lab-filter hidden>
+          <p class="c-filter__label" id="lab-filter-label">Filter by tag</p>
+          <div class="c-filter__options" role="group" aria-labelledby="lab-filter-label">
+            <button type="button" class="c-filter__option" data-tag="" aria-pressed="true">All</button>
+            {% for tag in labs.tags %}
+              <button type="button" class="c-filter__option" data-tag="{{ tag.slug }}" aria-pressed="false"><span aria-hidden="true">#</span>{{ tag.name }}</button>
+            {% endfor %}
+          </div>
+          <p class="c-filter__status" role="status" aria-live="polite"></p>
+        </div>
+      {% endif %}
+
+      {# Collection pattern from the U.S. Web Design System: thumbnail, heading, description, metadata, and tags. #}
+      <ul class="c-collection">
+        {% for lab in labs.items %}
+          <li class="c-collection__item" data-tags="{% for tag in lab.tags %}{{ tag.slug }} {% endfor %}">
+            <a class="c-collection__media" href="{{ lab.url }}" tabindex="-1" aria-hidden="true">
               <img src="{{ lab.previewUrl }}" width="{{ lab.preview.width }}" height="{{ lab.preview.height }}" alt="" loading="{% if loop.first %}eager{% else %}lazy{% endif %}" decoding="async">
             </a>
 
-            <div class="c-lab-card__body">
-              <p class="c-lab-card__kind">{{ lab.kind }}</p>
-              <h2 class="c-lab-card__title"><a href="{{ lab.url }}">{{ lab.title }}</a></h2>
-              <p class="c-lab-card__description">{{ lab.description }}</p>
+            <div class="c-collection__body">
+              <h2 class="c-collection__heading"><a href="{{ lab.url }}">{{ lab.title }}</a></h2>
+              <p class="c-collection__description">{{ lab.description }}</p>
 
-              <p class="c-lab-card__byline" data-lab-updated="{{ lab.labJsonUrl }}"{% if not lab.updated %} hidden{% endif %}>
-                Last updated <time datetime="{{ lab.updated }}">{% if lab.updated %}{{ lab.updated | dateFull }}{% endif %}</time>
-              </p>
+              <ul class="c-collection__meta" aria-label="About {{ lab.title }}">
+                <li>{{ lab.kind }}</li>
+                <li data-lab-updated="{{ lab.labJsonUrl }}"{% if not lab.updated %} hidden{% endif %}>Last updated <time datetime="{{ lab.updated }}">{% if lab.updated %}{{ lab.updated | dateFull }}{% endif %}</time></li>
+              </ul>
 
-              <p class="c-lab-card__links">
-                <a class="c-lab-card__cta" href="{{ lab.url }}">{{ lab.cta }}<span aria-hidden="true"> →</span></a>
+              {% if lab.tags.length %}
+                <ul class="c-collection__tags" aria-label="Tags">
+                  {% for tag in lab.tags %}
+                    <li><a href="/labs/?tag={{ tag.slug }}" data-tag="{{ tag.slug }}"><span aria-hidden="true">#</span>{{ tag.name }}</a></li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+
+              <p class="c-collection__links">
+                <a class="c-collection__cta" href="{{ lab.url }}">{{ lab.cta }}<span aria-hidden="true"> →</span></a>
                 {% for link in lab.links %}
                   <a href="{{ link.url }}">{{ link.label }}</a>
                 {% endfor %}
@@ -46,22 +69,69 @@ permalink: /labs/
     </div>
   </section>
 
-  {# Refresh "Last updated" from each lab, which can deploy after the site's last build. #}
   <script>
     (function () {
+      // Refresh "Last updated" from each lab, which can deploy after the site's last build.
       var format = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "America/New_York" });
-      document.querySelectorAll("[data-lab-updated]").forEach(function (byline) {
-        fetch(byline.getAttribute("data-lab-updated"), { cache: "no-cache" })
+      document.querySelectorAll("[data-lab-updated]").forEach(function (item) {
+        fetch(item.getAttribute("data-lab-updated"), { cache: "no-cache" })
           .then(function (response) { return response.ok ? response.json() : null; })
           .then(function (data) {
             if (!data || !data.updated || isNaN(Date.parse(data.updated))) return;
-            var time = byline.querySelector("time");
+            var time = item.querySelector("time");
             time.setAttribute("datetime", data.updated);
             time.textContent = format.format(new Date(data.updated));
-            byline.hidden = false;
+            item.hidden = false;
           })
           .catch(function () {});
       });
+
+      // Tag filter: one tag at a time, kept in the URL (?tag=maps) so a filtered view can be shared.
+      var filter = document.querySelector("[data-lab-filter]");
+      if (!filter) return;
+      var buttons = filter.querySelectorAll(".c-filter__option");
+      var status = filter.querySelector(".c-filter__status");
+      var items = document.querySelectorAll(".c-collection__item");
+      var known = {};
+      buttons.forEach(function (button) { known[button.getAttribute("data-tag")] = button; });
+
+      function apply(tag, updateUrl) {
+        if (!(tag in known)) tag = "";
+        var shown = 0;
+        items.forEach(function (item) {
+          var match = !tag || (" " + item.getAttribute("data-tags") + " ").indexOf(" " + tag + " ") !== -1;
+          item.hidden = !match;
+          if (match) shown++;
+        });
+        buttons.forEach(function (button) {
+          button.setAttribute("aria-pressed", String(button.getAttribute("data-tag") === tag));
+        });
+        var label = known[tag].textContent.replace(/^#/, "");
+        status.textContent = tag
+          ? "Showing " + shown + " of " + items.length + " labs tagged " + label + "."
+          : "Showing all " + items.length + " labs.";
+        if (updateUrl) {
+          var url = new URL(location.href);
+          if (tag) url.searchParams.set("tag", tag); else url.searchParams.delete("tag");
+          history.replaceState(null, "", url);
+        }
+      }
+
+      buttons.forEach(function (button) {
+        button.addEventListener("click", function () { apply(button.getAttribute("data-tag"), true); });
+      });
+
+      // A tag on a lab filters the page instead of reloading it.
+      document.querySelectorAll(".c-collection__tags a[data-tag]").forEach(function (link) {
+        link.addEventListener("click", function (event) {
+          event.preventDefault();
+          apply(link.getAttribute("data-tag"), true);
+          known[link.getAttribute("data-tag")].focus();
+        });
+      });
+
+      filter.hidden = false;
+      apply(new URLSearchParams(location.search).get("tag") || "", false);
     })();
   </script>
 {% endblock %}

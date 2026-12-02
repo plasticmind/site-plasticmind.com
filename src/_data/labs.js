@@ -16,6 +16,10 @@
 // - title, kind, and description: the card's text.
 // - preview: the screen cap's width and height, in pixels.
 // - links: extra links after the main "Open" link, such as the source code.
+// - tags: lowercase topics for the filter at the top of /labs/, such as "open data". Reuse an existing tag
+//   when one fits, so the filter stays short.
+//
+// The page reads `labs.items` (the labs, with their dates) and `labs.tags` ([{name, slug, count}], most used first).
 
 const ORIGIN = "https://plasticmind.com";
 
@@ -28,6 +32,7 @@ const labs = [
       "Gives every new Chrome window the same pinned tabs, in the same order, the way Arc does. A keyboard shortcut puts them back the way you saved them.",
     cta: "Get Stay Pinned",
     preview: { width: 1280, height: 800 },
+    tags: ["chrome extension", "productivity", "open source"],
     links: [
       { label: "Source on GitHub", url: "https://github.com/plasticmind/extension-stay-pinned" },
     ],
@@ -40,6 +45,7 @@ const labs = [
       "An interactive map of New York State generated from open data, in the style of a strategy game. Every hex, city, and number traces back to a public source. Built on Andrej Karpathy's usaciv.",
     cta: "Open the map",
     preview: { width: 1600, height: 1000 },
+    tags: ["maps", "open data", "data visualization", "new york"],
     links: [
       { label: "Karpathy's usaciv", url: "https://karpathy.ai/usaciv/" },
     ],
@@ -60,14 +66,27 @@ async function readUpdated(slug) {
   }
 }
 
+const tagSlug = (tag) => tag.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+
 module.exports = async function () {
-  return Promise.all(
+  const items = await Promise.all(
     labs.map(async (lab) => ({
       ...lab,
       url: `/labs/${lab.slug}/`,
       previewUrl: `${ORIGIN}/labs/${lab.slug}/preview.webp`,
       labJsonUrl: `/labs/${lab.slug}/lab.json`,
       updated: await readUpdated(lab.slug),
+      tags: (lab.tags || []).map((name) => ({ name, slug: tagSlug(name) })),
     })),
   );
+
+  const counts = new Map();
+  for (const lab of items) {
+    for (const tag of lab.tags) {
+      counts.set(tag.slug, { ...tag, count: (counts.get(tag.slug)?.count || 0) + 1 });
+    }
+  }
+  const tags = [...counts.values()].sort((a, b) => b.count - a.count || a.name.localeCompare(b.name));
+
+  return { items, tags };
 };
