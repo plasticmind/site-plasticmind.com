@@ -28,6 +28,16 @@ npm run build:prod # Production build
 
 **Before you push a renamed file:** `git mv` stages the rename but not edits you made to the file before the move. Run `git add` on the new path, or check `git show HEAD:<path>` after committing.
 
+## Labs
+
+`/labs/` lists experiments from `src/_data/labs.json`. Each lab lives in its own repository and deploys itself. This repository only links to it.
+
+- **How a lab is served:** each lab is a Cloudflare Worker with static assets only, no script. Its `wrangler.jsonc` claims the routes `plasticmind.com/labs/<slug>` and `plasticmind.com/labs/<slug>/*`. Worker routes take precedence over the Pages custom domain, but only for those paths, so the rest of the site still comes from Pages.
+- **Asset paths:** stage the lab's files at `<assets dir>/labs/<slug>/` so paths match the route. The lab must load its files by relative path.
+- **Cost:** static asset requests are free and unlimited, so labs don't count against the Workers Paid request quota.
+- **To add a lab:** deploy it from its own repository with `npx wrangler deploy`, check `https://plasticmind.com/labs/<slug>/`, then add an entry to `labs.json` and push. Example: `~/Sites/nys-labs/poc-nys-civ` (`wrangler.jsonc` and `scripts/deploy.sh`).
+- **Don't** use `wrangler pages project create` for a lab. Wrangler 4.170 turns it into a Workers deploy that auto-detects a folder and uploads everything in it.
+
 ## Structure
 
 - `src/content/posts/*.md` - Blog posts

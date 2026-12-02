@@ -1,0 +1,32 @@
+---
+title: "Labs"
+description: "Experiments, prototypes, and things I'm building with AI."
+"priority": "0.5"
+eleventyExcludeFromCollections: true
+permalink: /labs/
+---
+
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+  <section class="c-section">
+    <div class="l-container--lg">
+      <header class="c-archive-header">
+        <h1 class="c-archive-header__title">Labs</h1>
+        <p class="c-archive-header__description">Experiments, prototypes, and things I'm building with AI.</p>
+      </header>
+
+      <div class="c-topic-grid">
+        {% for lab in labs | reverse %}
+          <div class="c-topic-card">
+            <h2 class="c-topic-card__name">
+              <a href="/labs/{{ lab.slug }}/">{{ lab.title }}</a>
+            </h2>
+            <p class="c-topic-card__description">{{ lab.description }}</p>
+            <span class="c-topic-card__count"><time datetime="{{ lab.date }}">{{ (lab.date + "T12:00:00") | dateFull }}</time></span>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+{% endblock %}
