@@ -25,6 +25,32 @@ const ORIGIN = "https://plasticmind.com";
 
 const labs = [
   {
+    slug: "inside-elementinternals",
+    title: "Inside ElementInternals",
+    kind: "Interactive course",
+    description:
+      "An eight-module course on ElementInternals for web component authors: form association, constraint validation, and accessibility across the shadow boundary. Every concept has a live demo, and it ends with a case study from the New York State Design System.",
+    cta: "Start the course",
+    preview: { width: 1600, height: 1000 },
+    tags: ["web components", "accessibility", "tutorials", "open source"],
+    links: [
+      { label: "Source on GitHub", url: "https://github.com/plasticmind/elementinternals-a11y" },
+    ],
+  },
+  {
+    slug: "buildagon",
+    title: "Buildagon",
+    kind: "Browser game",
+    description:
+      "A cozy sandbox building game on a hexagonal grid. Shape islands, dig ponds that spill into waterfalls, and build little villages while the day drifts into night. Every model, effect, and sound is generated in code.",
+    cta: "Play Buildagon",
+    preview: { width: 1600, height: 1000 },
+    tags: ["games", "three.js", "procedural"],
+    links: [
+      { label: "Music credits", url: "/labs/buildagon/music/CREDITS.md" },
+    ],
+  },
+  {
     slug: "stay-pinned",
     title: "Stay Pinned",
     kind: "Chrome extension",
