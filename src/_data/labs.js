@@ -1,15 +1,18 @@
-// The experiments on /labs/, newest first.
+// The experiments on /labs/. The page lists them by when each was last updated,
+// newest first, so the order of this array doesn't matter.
 //
 // Each lab lives in its own repository and deploys itself to
 // plasticmind.com/labs/<slug>/ (see "Labs" in .claude/CLAUDE.md). Each lab
 // also publishes two files that this page reads:
 //
 // - preview.webp: the screen cap on the card. Use 16:10, such as 1600x1000.
-// - lab.json: {"updated": "<ISO date>"}, written by the lab's deploy script.
+// - lab.json: {"updated": "<ISO date>"}, the date of the lab's latest commit,
+//   written by the lab's deploy script. Commits that only publish the lab don't
+//   count, so publishing an old project doesn't make it look new.
 //
-// The build reads each lab.json for the card's "Last updated" line. The page
-// also refreshes that line in the browser, so a lab that deploys after the
-// site's last build still shows its new date.
+// The build reads each lab.json for the card's "Last updated" line and the
+// order. The page also refreshes the dates and the order in the browser, so a
+// lab that deploys after the site's last build still shows its new date.
 //
 // Fields:
 // - slug: the folder under /labs/.
@@ -47,6 +50,7 @@ const labs = [
     preview: { width: 1600, height: 1000 },
     tags: ["games", "three.js", "procedural"],
     links: [
+      { label: "Source on GitHub", url: "https://github.com/plasticmind/game-buildagon" },
       { label: "Music credits", url: "/labs/buildagon/music/CREDITS.md" },
     ],
   },
@@ -105,6 +109,10 @@ module.exports = async function () {
       tags: (lab.tags || []).map((name) => ({ name, slug: tagSlug(name) })),
     })),
   );
+
+  // Most recently updated first; a lab without a date goes last.
+  const time = (lab) => (lab.updated ? Date.parse(lab.updated) : -Infinity);
+  items.sort((a, b) => time(b) - time(a));
 
   const counts = new Map();
   for (const lab of items) {

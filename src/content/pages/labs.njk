@@ -82,9 +82,11 @@ permalink: /labs/
   <script>
     (function () {
       // Refresh "Last updated" from each lab, which can deploy after the site's last build.
+      // Then re-sort the list, newest first, in case a date changed.
       var format = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "America/New_York" });
-      document.querySelectorAll("[data-lab-updated]").forEach(function (item) {
-        fetch(item.getAttribute("data-lab-updated"), { cache: "no-cache" })
+      var list = document.querySelector(".c-collection");
+      var refreshes = [].map.call(document.querySelectorAll("[data-lab-updated]"), function (item) {
+        return fetch(item.getAttribute("data-lab-updated"), { cache: "no-cache" })
           .then(function (response) { return response.ok ? response.json() : null; })
           .then(function (data) {
             if (!data || !data.updated || isNaN(Date.parse(data.updated))) return;
@@ -94,6 +96,16 @@ permalink: /labs/
             item.hidden = false;
           })
           .catch(function () {});
+      });
+      Promise.all(refreshes).then(function () {
+        var dated = function (li) {
+          var time = li.querySelector("[data-lab-updated]:not([hidden]) time");
+          return time ? Date.parse(time.getAttribute("datetime")) || -Infinity : -Infinity;
+        };
+        var items = [].slice.call(list.children);
+        var sorted = items.slice().sort(function (a, b) { return dated(b) - dated(a); });
+        var changed = sorted.some(function (li, i) { return li !== items[i]; });
+        if (changed) sorted.forEach(function (li) { list.appendChild(li); });
       });
 
       // Search: plain words must all appear in a lab's title, kind, description, or tags. A query that starts with
