@@ -3097,7 +3097,8 @@ a.c-home-list__link:hover .c-home-list__title {
 /* ---------------------- */
 /* # Filter               */
 
-/* Single-select tag filter: square toggle buttons with aria-pressed. */
+/* Search a list: a GOV.UK-style text input (2px border, square corners), a Clear button, and suggested tags that
+   fill the input. */
 .c-filter {
   margin-block-end: var(--space-xl);
 }
@@ -3107,6 +3108,7 @@ a.c-home-list__link:hover .c-home-list__title {
 }
 
 .c-filter__label {
+  display: block;
   font-family: var(--font-family-ui);
   font-size: var(--font-sm);
   font-weight: 600;
@@ -3116,15 +3118,43 @@ a.c-home-list__link:hover .c-home-list__title {
   margin: 0 0 var(--space-sm);
 }
 
-.c-filter__options {
+.c-filter__control {
   display: flex;
-  flex-wrap: wrap;
   gap: var(--space-sm);
+  max-width: 40rem;
 }
 
-.c-filter__option {
-  min-height: 44px;
-  padding: 0 var(--space-md);
+.c-filter__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: var(--space-sm) var(--space-md);
+  font-family: var(--font-family-body);
+  font-size: var(--font-md);
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 2px solid var(--color-ink-weak);
+  border-radius: 0;
+}
+
+.c-filter__input::placeholder {
+  color: var(--color-text-weakest);
+}
+
+/* The Clear button replaces the browser's own clear control, which not every browser has. */
+.c-filter__input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.c-filter__input:focus {
+  outline: 3px solid var(--color-link);
+  outline-offset: 0;
+}
+
+.c-filter__clear,
+.c-filter__tag,
+.c-filter__empty-clear {
   font-family: var(--font-family-body);
   font-size: var(--font-sm);
   color: var(--color-text);
@@ -3135,25 +3165,83 @@ a.c-home-list__link:hover .c-home-list__title {
   transition: border-color var(--transition-sm) ease, background var(--transition-sm) ease;
 }
 
-.c-filter__option:hover {
+.c-filter__clear {
+  min-height: 48px;
+  padding: 0 var(--space-md);
+}
+
+.c-filter__clear[hidden] {
+  display: none;
+}
+
+.c-filter__clear:hover,
+.c-filter__tag:hover,
+.c-filter__empty-clear:hover {
   border-color: var(--color-ink);
 }
 
-.c-filter__option[aria-pressed="true"] {
+.c-filter__clear:focus-visible,
+.c-filter__tag:focus-visible,
+.c-filter__empty-clear:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 2px;
+}
+
+.c-filter__suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+  margin-block-start: var(--space-md);
+}
+
+.c-filter__suggestions-label {
+  font-family: var(--font-family-body);
+  font-size: var(--font-sm);
+  color: var(--color-text-weak);
+}
+
+.c-filter__tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin: 0;
+  padding: 0;
+}
+
+.c-filter__tag {
+  min-height: 36px;
+  padding: 0 var(--space-sm);
+}
+
+.c-filter__tag[aria-pressed="true"] {
   color: var(--color-ink-reverse);
   background: var(--color-ink);
   border-color: var(--color-ink);
 }
 
-.c-filter__option:focus-visible {
-  outline: 2px solid var(--color-link);
-  outline-offset: 2px;
-}
-
 .c-filter__status {
+  font-family: var(--font-family-body);
   font-size: var(--font-sm);
   color: var(--color-text-weakest);
   margin: var(--space-sm) 0 0;
+}
+
+.c-filter__empty {
+  padding-block: var(--space-xl);
+  color: var(--color-text-weak);
+  margin: 0;
+}
+
+.c-filter__empty[hidden] {
+  display: none;
+}
+
+.c-filter__empty-clear {
+  min-height: 36px;
+  margin-inline-start: var(--space-sm);
+  padding: 0 var(--space-sm);
 }
 
 /* ---------------------- */

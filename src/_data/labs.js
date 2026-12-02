@@ -16,8 +16,8 @@
 // - title, kind, and description: the card's text.
 // - preview: the screen cap's width and height, in pixels.
 // - links: extra links after the main "Open" link, such as the source code.
-// - tags: lowercase topics for the filter at the top of /labs/, such as "open data". Reuse an existing tag
-//   when one fits, so the filter stays short.
+// - tags: lowercase topics, such as "open data". The search on /labs/ matches them, and the five most used
+//   appear as suggestions under the search field. Reuse an existing tag when one fits.
 //
 // The page reads `labs.items` (the labs, with their dates) and `labs.tags` ([{name, slug, count}], most used first).
 
