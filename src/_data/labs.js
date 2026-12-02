@@ -37,10 +37,12 @@ const labs = [
     title: "NYS Civ",
     kind: "Interactive map",
     description:
-      "New York State drawn as a Civilization-style strategy map, built only from public data. Every hex traces back to a source, a vintage, and a placement method.",
+      "An interactive map of New York State generated from open data, in the style of a strategy game. Every hex, city, and number traces back to a public source. Built on Andrej Karpathy's usaciv.",
     cta: "Open the map",
     preview: { width: 1600, height: 1000 },
-    links: [],
+    links: [
+      { label: "Karpathy's usaciv", url: "https://karpathy.ai/usaciv/" },
+    ],
   },
 ];
 
