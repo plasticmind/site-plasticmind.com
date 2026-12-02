@@ -30,12 +30,13 @@ npm run build:prod # Production build
 
 ## Labs
 
-`/labs/` lists experiments from `src/_data/labs.json`. Each lab lives in its own repository and deploys itself. This repository only links to it.
+`/labs/` lists experiments from `src/_data/labs.js`, newest first. Each lab lives in its own repository and deploys itself. This repository only links to it.
 
 - **How a lab is served:** each lab is a Cloudflare Worker with static assets only, no script. Its `wrangler.jsonc` claims the routes `plasticmind.com/labs/<slug>` and `plasticmind.com/labs/<slug>/*`. Worker routes take precedence over the Pages custom domain, but only for those paths, so the rest of the site still comes from Pages.
 - **Asset paths:** stage the lab's files at `<assets dir>/labs/<slug>/` so paths match the route. The lab must load its files by relative path.
+- **What each lab publishes for its card:** `preview.webp`, a 16:10 screen cap, and `lab.json`, `{"updated": "<ISO date>"}`, which the lab's deploy script writes. The build reads `lab.json` for "Last updated," and a script on `/labs/` refreshes it in the browser, so the date stays current without a site rebuild. A lab that can't be reached still gets a card, without the date.
 - **Cost:** static asset requests are free and unlimited, so labs don't count against the Workers Paid request quota.
-- **To add a lab:** deploy it from its own repository with `npx wrangler deploy`, check `https://plasticmind.com/labs/<slug>/`, then add an entry to `labs.json` and push. Example: `~/Sites/nys-labs/poc-nys-civ` (`wrangler.jsonc` and `scripts/deploy.sh`).
+- **To add a lab:** deploy it from its own repository, check `https://plasticmind.com/labs/<slug>/`, then add an entry to `labs.js` and push. Examples: `~/Sites/nys-labs/poc-nys-civ` (`scripts/deploy.sh`, a web app) and `~/Sites/labs/extension-stay-pinned` (`scripts/deploy-site.sh`, a landing page for a Chrome extension). Each has a `wrangler.jsonc`.
 - **Don't** use `wrangler pages project create` for a lab. Wrangler 4.170 turns it into a Workers deploy that auto-detects a folder and uploads everything in it.
 
 ## Structure

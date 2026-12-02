@@ -3096,6 +3096,132 @@ a.c-home-list__link:hover .c-home-list__title {
 }
 
 /* ---------------------- */
+/* # Lab List & Card      */
+
+.c-lab-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+}
+
+.c-lab-card {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 4fr);
+  align-items: center;
+  gap: var(--space-xl);
+  padding: var(--space-lg);
+  background: var(--color-surface-alt);
+  border-left: 3px solid var(--coral-500);
+  border-radius: var(--radius-md);
+}
+
+.c-lab-card__media {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+  line-height: 0;
+}
+
+.c-lab-card__media img {
+  display: block;
+  margin: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform var(--transition-md) ease;
+}
+
+.c-lab-card:hover .c-lab-card__media img {
+  transform: scale(1.02);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .c-lab-card__media img {
+    transition: none;
+  }
+
+  .c-lab-card:hover .c-lab-card__media img {
+    transform: none;
+  }
+}
+
+.c-lab-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.c-lab-card__kind {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-sm);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-weakest);
+  margin: 0;
+}
+
+.c-lab-card__title {
+  font-family: var(--font-family-heading);
+  font-size: var(--font-xl);
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.c-lab-card__title a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.c-lab-card__title a:hover,
+.c-lab-card__title a:focus-visible {
+  color: var(--color-link);
+  text-decoration: underline;
+}
+
+.c-lab-card__description {
+  font-size: var(--font-md);
+  line-height: 1.5;
+  color: var(--color-text-weak);
+  margin: 0;
+}
+
+.c-lab-card__byline {
+  font-size: var(--font-sm);
+  color: var(--color-text-weakest);
+  margin: 0;
+}
+
+.c-lab-card__byline[hidden] {
+  display: none;
+}
+
+.c-lab-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm) var(--space-lg);
+  font-size: var(--font-sm);
+  margin: var(--space-sm) 0 0;
+}
+
+.c-lab-card__cta {
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .c-lab-card {
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
+    padding: var(--space-md);
+  }
+}
+
+/* ---------------------- */
 /* # Random Posts         */
 
 .c-random-posts {

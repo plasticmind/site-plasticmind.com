@@ -1,6 +1,7 @@
 ---
 title: "Labs"
 description: "Experiments, prototypes, and things I'm building with AI."
+section: "labs"
 "priority": "0.5"
 eleventyExcludeFromCollections: true
 permalink: /labs/
@@ -16,17 +17,51 @@ permalink: /labs/
         <p class="c-archive-header__description">Experiments, prototypes, and things I'm building with AI.</p>
       </header>
 
-      <div class="c-topic-grid">
-        {% for lab in labs | reverse %}
-          <div class="c-topic-card">
-            <h2 class="c-topic-card__name">
-              <a href="/labs/{{ lab.slug }}/">{{ lab.title }}</a>
-            </h2>
-            <p class="c-topic-card__description">{{ lab.description }}</p>
-            <span class="c-topic-card__count"><time datetime="{{ lab.date }}">{{ (lab.date + "T12:00:00") | dateFull }}</time></span>
-          </div>
+      <ul class="c-lab-list">
+        {% for lab in labs %}
+          <li class="c-lab-card">
+            <a class="c-lab-card__media" href="{{ lab.url }}" tabindex="-1" aria-hidden="true">
+              <img src="{{ lab.previewUrl }}" width="{{ lab.preview.width }}" height="{{ lab.preview.height }}" alt="" loading="{% if loop.first %}eager{% else %}lazy{% endif %}" decoding="async">
+            </a>
+
+            <div class="c-lab-card__body">
+              <p class="c-lab-card__kind">{{ lab.kind }}</p>
+              <h2 class="c-lab-card__title"><a href="{{ lab.url }}">{{ lab.title }}</a></h2>
+              <p class="c-lab-card__description">{{ lab.description }}</p>
+
+              <p class="c-lab-card__byline" data-lab-updated="{{ lab.labJsonUrl }}"{% if not lab.updated %} hidden{% endif %}>
+                Last updated <time datetime="{{ lab.updated }}">{% if lab.updated %}{{ lab.updated | dateFull }}{% endif %}</time>
+              </p>
+
+              <p class="c-lab-card__links">
+                <a class="c-lab-card__cta" href="{{ lab.url }}">{{ lab.cta }}<span aria-hidden="true"> →</span></a>
+                {% for link in lab.links %}
+                  <a href="{{ link.url }}">{{ link.label }}</a>
+                {% endfor %}
+              </p>
+            </div>
+          </li>
         {% endfor %}
-      </div>
+      </ul>
     </div>
   </section>
+
+  {# Refresh "Last updated" from each lab, which can deploy after the site's last build. #}
+  <script>
+    (function () {
+      var format = new Intl.DateTimeFormat("en-US", { dateStyle: "long", timeZone: "America/New_York" });
+      document.querySelectorAll("[data-lab-updated]").forEach(function (byline) {
+        fetch(byline.getAttribute("data-lab-updated"), { cache: "no-cache" })
+          .then(function (response) { return response.ok ? response.json() : null; })
+          .then(function (data) {
+            if (!data || !data.updated || isNaN(Date.parse(data.updated))) return;
+            var time = byline.querySelector("time");
+            time.setAttribute("datetime", data.updated);
+            time.textContent = format.format(new Date(data.updated));
+            byline.hidden = false;
+          })
+          .catch(function () {});
+      });
+    })();
+  </script>
 {% endblock %}
