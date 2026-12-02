@@ -71,7 +71,7 @@ eleventyNavigation:
     <ul class="c-home-list">
       {% for item in homeTalks %}
         <li class="c-home-list__item">
-          <a href="{{ item.url }}" class="c-home-list__link" rel="external">
+          <a href="{{ item.url }}" class="c-home-list__link"{% if item.url.startsWith("http") %} rel="external"{% endif %}>
             <span class="c-home-list__title">{{ item.title }}</span>
             <span class="c-home-list__meta">
               <span class="c-home-list__source">{{ item.venue }}</span>
@@ -91,7 +91,7 @@ eleventyNavigation:
       {% for item in homeAwards %}
         <li class="c-home-list__item">
           {% if item.url %}
-            <a href="{{ item.url }}" class="c-home-list__link" rel="external">
+            <a href="{{ item.url }}" class="c-home-list__link"{% if item.url.startsWith("http") %} rel="external"{% endif %}>
               <span class="c-home-list__title">{{ item.title }}</span>
               <span class="c-home-list__meta">
                 <span class="c-home-list__source">{{ item.org }}</span>
@@ -119,7 +119,7 @@ eleventyNavigation:
     <ul class="c-home-list c-home-list--projects">
       {% for item in homeProjects %}
         <li class="c-home-list__item">
-          <a href="{{ item.url }}" class="c-home-list__link" rel="external">
+          <a href="{{ item.url }}" class="c-home-list__link"{% if item.url.startsWith("http") %} rel="external"{% endif %}>
             <span class="c-home-list__title">{{ item.title }}</span>
             <span class="c-home-list__meta">
               <span class="c-home-list__source">{{ item.description }}</span>
