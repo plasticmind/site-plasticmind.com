@@ -2288,6 +2288,13 @@
   "webpWidth": 1600,
   "small": "/assets/i/nys-nyc-crew-800w.webp"
  },
+ "/assets/i/nysds-annoyingly-good.jpg": {
+  "width": 1280,
+  "height": 720,
+  "webp": "/assets/i/nysds-annoyingly-good.webp",
+  "webpWidth": 1280,
+  "small": "/assets/i/nysds-annoyingly-good-800w.webp"
+ },
  "/assets/i/nysds-playground-card-slide.png": {
   "width": 2560,
   "height": 1600,
