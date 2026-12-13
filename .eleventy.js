@@ -24,6 +24,7 @@ const categoryList = require("./src/_11ty/collections/categoryList.js");
 const sitemapHubs = require("./src/_11ty/collections/sitemapHubs.js");
 const topicHubs = require("./src/_11ty/collections/topicHubs.js");
 const { bySlug } = require("./src/_11ty/topics.js");
+const entries = require("./src/_11ty/collections/entries.js");
 
 // transforms
 const pictures = require("./src/_11ty/transforms/pictures.js");
@@ -67,6 +68,8 @@ module.exports = (eleventyConfig) => {
     eleventyConfig.addCollection("categoryList", categoryList);
     eleventyConfig.addCollection("sitemapHubs", sitemapHubs);
     eleventyConfig.addCollection("topicHubs", topicHubs);
+    eleventyConfig.addCollection("entries", entries.entries);
+    eleventyConfig.addCollection("now", entries.now);
 
     // transforms
     eleventyConfig.addTransform("pictures", pictures);

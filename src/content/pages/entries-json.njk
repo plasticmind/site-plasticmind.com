@@ -1,0 +1,14 @@
+---
+permalink: /entries.json
+eleventyExcludeFromCollections: true
+---
+{#- The entry index: every entry in one list, plus the current Now digest.
+    Pages and agents read the same data (plan: machine layer). -#}
+{
+  "now": [{% for entry in collections.now %}{{ entry.url | dump | safe }}{% if not loop.last %}, {% endif %}{% endfor %}],
+  "entries": [
+    {%- for entry in collections.entries %}
+    {"type": {{ entry.type | dump | safe }}, "title": {{ entry.title | dump | safe }}, "url": {{ entry.url | dump | safe }}, "date": "{{ entry.date | dateISO }}", "topics": {{ entry.topics | dump | safe }}, "external": {{ entry.external }}}{% if not loop.last %},{% endif %}
+    {%- endfor %}
+  ]
+}

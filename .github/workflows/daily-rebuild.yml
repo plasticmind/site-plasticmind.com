@@ -1,0 +1,32 @@
+# Rebuilds plasticmind.com once a day, so the Now digest drops expired
+# entries and picks up new releases and lab updates without a commit.
+#
+# It calls a Cloudflare Pages deploy hook. To turn it on:
+# 1. In the Cloudflare dashboard, open Workers & Pages > plasticmind-com >
+#    Settings > Builds > Deploy hooks, and add a hook for the main branch.
+# 2. In GitHub, add the hook's URL as the repository secret
+#    CF_PAGES_DEPLOY_HOOK.
+# Until the secret exists, the job skips the call and succeeds.
+name: Daily rebuild
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # 09:17 UTC, early morning in New York
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the Cloudflare Pages deploy hook
+        env:
+          HOOK: ${{ secrets.CF_PAGES_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "CF_PAGES_DEPLOY_HOOK isn't set; skipping."
+            exit 0
+          fi
+          curl --fail --silent --show-error -X POST "$HOOK" > /dev/null
+          echo "Rebuild requested."
