@@ -42,13 +42,16 @@ npm run build:prod # Production build
 
 ## Structure
 
-- `src/content/posts/*.md` - Blog posts
+- `src/content/posts/*.md` - Blog posts (essays)
+- `src/content/notes/*.md` - Short notes at `/notes/<slug>/` (see `notes.11tydata.js`)
+- `src/content/elsewhere/*.md` - Off-site work (talks, podcasts, releases, awards, press), one file each; no pages of their own (see `elsewhere.11tydata.js`)
+- `src/content/topics/` - Topic hubs at `/topics/` and `/topics/<topic>/`
 - `src/_includes/layouts/` - Nunjucks templates (base.njk, post.njk)
 - `src/_includes/partials/` - Reusable template parts
 - `src/assets/css/` - Stylesheets (global.css, tokens-primitive.css, tokens-semantic.css, prism.css)
 - `src/_11ty/filters/` - Eleventy filters
-- `src/_11ty/collections/` - Custom collections (posts, tagList, categoryList)
-- `src/_data/` - Global data (site.js, categoryDescriptions.json, tagDescriptions.json)
+- `src/_11ty/collections/` - Custom collections (posts, tagList, categoryList, topicHubs, entries, now)
+- `src/_data/` - Global data (site.js, topicMap.json, categoryDescriptions.json, tagDescriptions.json, plus fetched `nysdsReleases.js` and `pdsIssues.js`)
 - `.eleventy.js` - Build configuration with plugins
 - `public/` - Generated output (don't edit)
 
@@ -80,9 +83,9 @@ npm run build:prod # Production build
 
 ## Taxonomy
 
-**Categories** (18): Uppercase in frontmatter, displayed lowercase. Defined in `categoryDescriptions.json` (keyed by slug). Category pages at `/category/{slug}/`.
+**Topics** (v3): six professional topics plus Life, defined in `src/_data/topicMap.json` (`ai-agents`, `accessibility`, `design-systems`, `leadership-teams`, `publishing-platforms`, `web-craft`, `life`). Each post lists `topics: [primary, ...]` in front matter; the first is its home. A post without the line gets topics from the map: personal posts go to Life, professional ones follow their tags and category. Hubs at `/topics/<slug>/`.
 
-**Tags** (13): Always lowercase in frontmatter. Defined in `tagDescriptions.json`. Tag pages at `/tags/{slug}/`. Tags cross-cut categories (e.g., `design systems` and `ai` span multiple categories).
+**Categories** (17) and **tags** (15) stay in front matter. Their old pages no longer build: `/category/<slug>/` and `/tags/<slug>/` redirect to the topic hub the map names, with narrow ones as a filter (`?c=<category>` or `?t=<tag>`). Life uses the old personal categories as filters.
 
 **Journal page**: `/journal/` (renamed from `/blog/`). Shows title + hashtag category + subtitle + date. `/blog/` redirects to `/journal/`.
 
@@ -96,6 +99,8 @@ npm run build:prod # Production build
 - `featured_image_url` - Hero image, also the share-card image (falls back to the post's first image, then the logo)
 - `meta_description` - Search snippet. Falls back to `excerpt`, then `subtitle`, then the post's opening text
 - `seo_title` - Overrides the whole `<title>` (use it to tell apart posts that share a title)
+- `tier` - `featured` (a topic's start-here pick), `kept` (the default), `archived` (noindex, still in site search and the archive), or `retired` (doesn't build; its URL redirects to its topic hub, and the file stays so it can come back). Set on every post in milestone 0 (December 2026)
+- `topics` - Array of topic slugs, primary first (see Taxonomy)
 - `noindex: true` - Keeps the post on the site and in site search, but out of search engines and the sitemap. Set on 81 short personal posts from 2015 and earlier
 - `crawl: "false"` - Hides the page from search engines, the sitemap, and site search
 
@@ -113,13 +118,15 @@ Post images go flat in `src/assets/i/` (served at `/assets/i/`). No subdirectori
 
 **Eleventy data files**: Use JSON not YAML. Avoid naming collisions with frontmatter fields (use `tagDescriptions.json` not `tags.json`).
 
-**Redirects**: `src/_redirects` has 183 rules covering WP migration + category/tag consolidation. Cloudflare Pages and Netlify both support this format. Max 2000 rules.
+**Redirects**: hand-written rules live in `src/_11ty/redirects-manual.txt`. The build writes `public/_redirects` from them plus generated rules for categories, tags, retired posts, and journal list pages past the end, and rewrites every target to its final URL so nothing redirects twice (`src/_11ty/redirects.js`). **Cloudflare Pages applies a matching redirect even when a file exists at that path**, so a rule must never name a page the site builds. `scripts/check-urls.js` runs after every build and fails it if any of the v2 site's URLs (`scripts/v2-urls.txt`) ends in a 404 or two redirects, or if a redirect hides a built page. Eleventy doesn't empty `public/`, so to check locally, build into an empty folder (`npx eleventy --output=<dir>`) and run `node scripts/check-urls.js <dir>`. Limits: 2,000 static rules and 100 dynamic ones, statics first.
 
 ## Filters & Collections
 
 **Filters** (`src/_11ty/filters/`): `excludeDrafts`, `excludeFuture`, `excludeNoIndex` (crawl: "false"), `relatedPosts` (by tags/categories), `postsByMonthYear`, date formatters (`dateISO`, `dateFull`, `dateShort`).
 
-**Collections** (`src/_11ty/collections/`): `posts.js` (filtered, sorted newest-first), `tagList.js`, `categoryList.js`, `sitemapHubs.js` (tag, category, and section pages for the sitemap).
+**Collections** (`src/_11ty/collections/`): `posts.js` (filtered, sorted newest-first), `tagList.js`, `categoryList.js`, `sitemapHubs.js` (topic and section pages for the sitemap), `topicHubs.js` (each topic with its posts and start-here picks), and `entries.js`: `entries` merges essays, notes, labs, elsewhere files, fetched NYSDS releases, and fetched PDS issues into one shape, and `now` applies the Now digest rules (pinned first, then at most two per type and six in all, 60 days, notes 14). `/entries.json` writes both.
+
+**Fetched data**: `nysdsReleases.js` (GitHub API) and `pdsIssues.js` (PDS RSS) use Eleventy Fetch with a one-day cache in `.cache/`. A source that's down drops out of the build instead of failing it. `.github/workflows/daily-rebuild.yml` rebuilds the site each morning through a Cloudflare Pages deploy hook (secret `CF_PAGES_DEPLOY_HOOK`), so Now expires entries without a commit.
 
 ## Non-Obvious
 
