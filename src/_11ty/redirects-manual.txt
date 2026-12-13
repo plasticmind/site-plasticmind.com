@@ -1,10 +1,14 @@
 # =============================================================================
-# Netlify / Cloudflare Pages Redirects
+# Hand-written redirects
 # =============================================================================
+# The build turns this file into public/_redirects (see src/_11ty/redirects.js).
+# It adds a rule for every category, tag, and retired post, and rewrites any
+# target that itself redirects, so no URL takes more than one hop.
 # Covers WordPress migration + category/tag consolidation (March 2026).
 # Rules are processed top-to-bottom; first match wins.
-# Without the ! (force) suffix, redirects only fire when no file exists at the
-# requested path — so existing static pages (e.g. /accessibility/) are safe.
+# Cloudflare Pages applies a matching rule even when a file exists at that
+# path, so a rule must never name a page the site builds. The build's URL
+# check (scripts/check-urls.js) fails when one does.
 #
 # IMPORTANT: Cloudflare Pages limits dynamic rules (with * or :splat) to 100.
 # Static rules that appear AFTER a dynamic rule count as dynamic.
@@ -42,11 +46,11 @@
 /tags/design/             /category/design/                         301
 /tags/family/             /category/people/                         301
 /tags/ethanscott/         /category/people/                         301
-/tags/customfields/       /tags/movable-type/                       301
+/tags/customfields/       /topics/publishing-platforms/                       301
 /tags/friendship/         /category/people/                         301
-/tags/wordpress/          /category/web-development/               301
+/tags/wordpress/          /topics/publishing-platforms/               301
 /tags/ethan/              /category/people/                         301
-/tags/blogging/           /category/web-development/               301
+/tags/blogging/           /topics/publishing-platforms/               301
 /tags/hack/               /category/web-development/                301
 /tags/goodies/            /category/miscellany/                     301
 /tags/resources/          /archives/                                301
@@ -77,16 +81,16 @@
 /category/the-pen/             /category/writing/                  301
 
 # Merges into Web Development
-/category/blogging-cms/        /category/web-development/          301
-/category/movable-type/        /category/web-development/          301
-/category/blogging/            /category/web-development/          301
-/category/cms/                 /category/web-development/          301
-/category/wordpress/           /category/web-development/          301
+/category/blogging-cms/        /topics/publishing-platforms/          301
+/category/movable-type/        /topics/publishing-platforms/          301
+/category/blogging/            /topics/publishing-platforms/          301
+/category/cms/                 /topics/publishing-platforms/          301
+/category/wordpress/           /topics/publishing-platforms/          301
 /category/code/                /category/web-development/          301
 /category/css/                 /category/web-development/          301
 /category/app/                 /category/web-development/          301
 /category/mobile/              /category/web-development/          301
-/category/accessibility/       /category/web-development/          301
+/category/accessibility/       /topics/accessibility/          301
 /category/tech-tips/           /category/web-development/          301
 /category/apple/               /category/web-development/          301
 /category/users/               /category/web-development/          301
@@ -126,13 +130,12 @@
 # -----------------------------------------------------------------------------
 /0s-and-1s/           /category/technology/               301
 /30-day-challenge/    /category/personal/                 301
-/accessibility/       /category/web-development/          301
 /america/             /category/culture-politics/     301
 /announcements/       /category/miscellany/               301
 /app/                 /category/web-development/          301
 /apple/               /category/web-development/          301
-/blogging/            /category/web-development/         301
-/cms/                 /category/web-development/         301
+/blogging/            /topics/publishing-platforms/         301
+/cms/                 /topics/publishing-platforms/         301
 /code/                /category/web-development/          301
 /css/                 /category/web-development/          301
 /design/              /category/design/                   301
@@ -152,7 +155,7 @@
 /mind/                /category/mind/                     301
 /miscellany/          /category/miscellany/               301
 /mobile/              /category/web-development/          301
-/movable-type/        /category/web-development/         301
+/movable-type/        /topics/publishing-platforms/         301
 /movies/              /category/reviews/                  301
 /podcasts/            /category/reviews/                  301
 /projects/            /category/miscellany/               301
@@ -166,7 +169,7 @@
 /uncategorized/       /category/miscellany/               301
 /users/               /category/web-development/          301
 /wedding/             /category/people/                   301
-/wordpress/           /category/web-development/         301
+/wordpress/           /topics/publishing-platforms/         301
 /world/               /category/culture-politics/     301
 /writing/             /category/writing/                  301
 
@@ -195,6 +198,8 @@
 /wp-login.php    /   301
 
 
+# @generated: the build puts its static rules here.
+
 # =============================================================================
 # DYNAMIC RULES (with * or :splat — max 100 on Cloudflare Pages)
 # =============================================================================
@@ -214,7 +219,11 @@
 
 /0s-and-1s/*           /journal/:splat   301
 /30-day-challenge/*    /journal/:splat   301
-/accessibility/*       /journal/:splat   301
+# /accessibility/ is the site's accessibility statement, so this WP category
+# uses placeholders, which need a post slug, instead of a splat, which would
+# also match the statement page.
+/accessibility/:slug/  /journal/:slug/   301
+/accessibility/:slug   /journal/:slug/   301
 /america/*             /journal/:splat   301
 /announcements/*       /journal/:splat   301
 /app/*                 /journal/:splat   301

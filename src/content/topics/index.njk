@@ -1,0 +1,23 @@
+---
+title: "Topics: writing by Jesse Gardner"
+description: "Six topics from writing about the web since 1999, plus Life."
+permalink: /topics/
+eleventyExcludeFromCollections: true
+---
+{#- Milestone 1 stand-in; milestone 3 designs this page. -#}
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+<section class="c-section">
+  <div class="l-container--lg">
+    <header class="c-archive-header">
+      <h1 class="c-archive-header__title">Topics</h1>
+    </header>
+    <ul>
+      {% for topic in collections.topicHubs %}
+      <li><a href="/topics/{{ topic.slug }}/">{{ topic.name }}</a>: {{ topic.description }} ({{ topic.posts.length }} posts)</li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+{% endblock %}

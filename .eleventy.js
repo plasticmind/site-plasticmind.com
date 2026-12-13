@@ -22,6 +22,8 @@ const posts = require("./src/_11ty/collections/posts.js");
 const tagList = require("./src/_11ty/collections/tagList.js");
 const categoryList = require("./src/_11ty/collections/categoryList.js");
 const sitemapHubs = require("./src/_11ty/collections/sitemapHubs.js");
+const topicHubs = require("./src/_11ty/collections/topicHubs.js");
+const { bySlug } = require("./src/_11ty/topics.js");
 
 // transforms
 const pictures = require("./src/_11ty/transforms/pictures.js");
@@ -56,11 +58,15 @@ module.exports = (eleventyConfig) => {
             .replace(/^Movable type$/, "Movable Type");
     });
 
+    // A topic's display name from its slug, as src/_data/topicMap.json defines it.
+    eleventyConfig.addFilter("topicName", (slug) => (bySlug.get(slug) || { name: slug }).name);
+
     // collections
     eleventyConfig.addCollection("posts", posts);
     eleventyConfig.addCollection("tagList", tagList);
     eleventyConfig.addCollection("categoryList", categoryList);
     eleventyConfig.addCollection("sitemapHubs", sitemapHubs);
+    eleventyConfig.addCollection("topicHubs", topicHubs);
 
     // transforms
     eleventyConfig.addTransform("pictures", pictures);
@@ -109,7 +115,7 @@ module.exports = (eleventyConfig) => {
     eleventyConfig.addPassthroughCopy("./src/assets/css/");
     eleventyConfig.addPassthroughCopy("./src/assets/js/");
     eleventyConfig.addPassthroughCopy("./src/robots.txt");
-    eleventyConfig.addPassthroughCopy("./src/_redirects"); // Cloudflare Pages redirects
+    // public/_redirects comes from src/content/pages/redirects.11ty.js.
     eleventyConfig.addPassthroughCopy("./src/_headers"); // Cloudflare Pages headers
 
     // base config
@@ -120,7 +126,7 @@ module.exports = (eleventyConfig) => {
             includes: "_includes",
             data: "_data"
         },
-        templateFormats: ["njk", "md"],
+        templateFormats: ["njk", "md", "11ty.js"],
         htmlTemplateEngine: "njk",
         markdownTemplateEngine: "njk"
     };

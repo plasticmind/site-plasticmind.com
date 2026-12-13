@@ -5,6 +5,9 @@
 {% set nextPost = collections.posts | getNextCollectionItem(page) %}
 
 <article class="c-article c-article--single"{% if crawl != 'false' %} data-pagefind-body{% endif %}>
+  {#- Search filters: entry type and topics. Empty elements, so they add no text to the index. -#}
+  <span data-pagefind-filter="type:Essay" hidden></span>
+  {%- for topic in topics %}<span data-pagefind-filter="topic:{{ topic | topicName }}" hidden></span>{% endfor %}
 
   {# = Feature Image #}
   {% if featured_image_url %}
