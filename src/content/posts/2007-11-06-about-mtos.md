@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 355
+tier: archived
+topics: [publishing-platforms]
 ---
 
 In June, Six Apart announced that it would be offering it’s flagship product, Movable Type, under an open source model later this year. Lots of speculation has been swirling around it, so here are a few things you should know about Movable Type Open Source:

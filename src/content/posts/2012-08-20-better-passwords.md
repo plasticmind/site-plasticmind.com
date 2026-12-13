@@ -15,6 +15,8 @@ meta_description: "A simple system for keeping passwords secure, unguessable, an
 context: professional
 fix: false
 hits: 6120
+tier: kept
+topics: [web-craft]
 ---
 
 For years I used passwords that were the real-world equivalent of hiding my wallet in my shoe at the beach. Passwords from favorite video games. My last name and the two digits of my birth year. The word “password” backwards. In the words of Seinfeld, “What kind of criminal mastermind would it take to break through that impenetrable fortress of security?”

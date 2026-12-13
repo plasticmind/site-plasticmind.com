@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 454
+tier: archived
+topics: [web-craft]
 ---
 
 Unless you count watching <a href="https://www.youtube.com/watch?v=4tK70tHKhME">*The Secret City*</a> with Mark Kistler on Saturday mornings as a child, the only formal training I’ve had in graphic design is an Intro to Desktop Publishing class that taught me the keyboard shortcuts in Photoshop and Illustrator. Everything else I’ve learned through observation and synthesis. That’s one of the great things about the Internet: there is no dearth of brilliant people taking chances, making progress and sharing their findings.

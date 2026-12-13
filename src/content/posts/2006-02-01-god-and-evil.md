@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 209
+tier: archived
+topics: [life]
 ---
 
 I've been having a "heated discussion" (Andy's words, not mine) over <a href="https://www.xanga.com/seriousandy/432538517/which-is-a-way-of-saying-i-really-dig-your-blog.html">at a friend's blog</a> and while the discussion has been good, I feel as though I have overstayed my welcome. So I'm moving the discussion front and center, partly to make keeping up on the discussion easier (navigating 'round Xanga stinks) and partly to have a record of it on my own blog.

@@ -13,6 +13,8 @@ categories: ["Design"]
 tags: ["design systems", "ai", "new york"]
 meta_description: "Knapsack's Sam Alexander ran evals against the New York State Design System and found agents using its MCP server matched quality at 7x lower token cost."
 context: professional
+tier: featured
+topics: [ai-agents, design-systems]
 ---
 
 The [New York State Design System](https://designsystem.ny.gov/) has been called many things, but "annoyingly good" is a first. 😂

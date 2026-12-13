@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 275
+tier: archived
+topics: [life]
 ---
 
 When I was a child, my father sat down at the piano and told to play what I felt. If I played a wrong note, he'd say, "There are no mistakes. Work it into the song." I'd pour my heart out to the keys there in the darkness... truly, <a href="https://www.youtube.com/watch?v=_NSuIYwBxu4">no one knows me like the piano</a>. I've never been a great technical pianist, but there's nothing more captivating or cathartic than sitting down at the keys and wandering a bit.

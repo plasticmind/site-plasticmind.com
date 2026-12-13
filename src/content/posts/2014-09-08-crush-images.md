@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 430
+tier: archived
+topics: [web-craft]
 ---
 
 We have lots of different images that make <a title="Simply Recipes: A Food and Cooking Blog" href="https://www.simplyrecipes.com">Simply Recipes</a>—more than 40, in fact.  The logo, stylistic elements, UI icons, third-party badges, and social media icons, along with double-sized retina versions of many of them.  And I haven't even mentioned the images for our separate mobile template.

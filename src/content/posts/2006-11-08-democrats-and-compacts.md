@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 169
+tier: archived
+topics: [life]
 ---
 
 It's rainy and cold here, the kind that makes you want to stay in bed all morning.

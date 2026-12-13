@@ -12,6 +12,8 @@ categories: ["Writing"]
 tags: []
 meta_description: "One of my goals for 2026 is to write more publicly. Here's my list of posts I want to write."
 context: personal
+tier: kept
+topics: [life]
 ---
 
 One of my goals for 2026 is to write more publicly. Here's my long-running list of posts I want to write:

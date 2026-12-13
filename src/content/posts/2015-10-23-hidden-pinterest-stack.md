@@ -14,6 +14,8 @@ meta_description: "A handy little trick that lets you offer your users a Pintere
 context: professional
 fix: false
 hits: 3511
+tier: archived
+topics: [publishing-platforms]
 ---
 
 Specifically, we started looking for ways to make the sharing experience better for users and more effective overall. Pinterest has always been important to us since we're a recipe site and so many people use Pinterest as a recipe box. We discovered lots of room for improvement and made three significant changes on our site that have enhanced the pinning experience and have ultimately resulted in more referrals from Pinterest.

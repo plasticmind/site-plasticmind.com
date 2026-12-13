@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 608
+tier: kept
+topics: [life]
 ---
 
 In the continuing saga of <a href="/journal/december-making-day5-home-renovation-plans/">my renovation plans</a> for the foyer of our house, you know that I’ve <a href="/journal/december-making-day7-unmaking-wall/">torn down the wall closing in our entryway</a> and <a href="/journal/december-making-day11-build-that-wall/">framed in a new pantry and coat closet</a> in that space. For day 17, I finished the major work by sheetrocking the closet and shiplapping the rear wall.

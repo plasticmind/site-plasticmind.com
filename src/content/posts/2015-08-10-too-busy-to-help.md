@@ -15,6 +15,8 @@ meta_description: "Looking for needs, stopping to help, and doing what you can w
 context: personal
 fix: false
 hits: 397
+tier: archived
+topics: [life]
 ---
 
 I woke up yesterday thinking about the parable of the Good Samaritan.

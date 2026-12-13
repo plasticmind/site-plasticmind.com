@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 1347
+tier: archived
+topics: [publishing-platforms]
 ---
 
 One of the most important things we do to help make our site perform well in Google is including <a href="https://schema.org/Recipe">Schema.org markup</a> on our pages. In the off-chance you don’t know what that is, here it is in a nutshell: additional markup on your web page that helps sites like Google better understand the information on the page.

@@ -13,6 +13,8 @@ categories: ["Personal"]
 tags: []
 meta_description: "A year-end confession about the unhealthy cycle of overwork and giving my family only scraps of time and energy."
 context: personal
+tier: kept
+topics: [life]
 ---
 
 Confession time: I wrote up a year-end review for our family and realized while writing it that this was a weird year for my family — and it's largely because of me.

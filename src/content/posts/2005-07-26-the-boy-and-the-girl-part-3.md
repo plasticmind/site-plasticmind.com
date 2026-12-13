@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: true
 hits: 332
+tier: kept
+topics: [life]
 ---
 
 <div class="thumb-left"><img src="/assets/i/story-theboyandthegirl.gif" alt="The Boy and the Girl: An Engagement Story" class="noborder" /></div>

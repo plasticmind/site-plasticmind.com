@@ -14,6 +14,8 @@ meta_description: "Help! My recipe thumbnails aren't showing up in Google search
 context: professional
 fix: false
 hits: 888
+tier: archived
+topics: [publishing-platforms]
 ---
 
 **Update:** It appears that Google now prefers metadata (Schema.org) over microformats (hrecipe). More information on <a title="How We Got Our Rich Snippets Back" href="/journal/get-recipe-rich-snippets-back/">my blog post about switching to metadata</a>.

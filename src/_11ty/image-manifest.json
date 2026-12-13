@@ -1968,6 +1968,13 @@
   "webpWidth": 1024,
   "small": "/assets/i/jesse-gardner-ksjFtCQpkmk-unsplash-1024x646-800w.webp"
  },
+ "/assets/i/jesse-gardner-portrait.jpg": {
+  "width": 1122,
+  "height": 1402,
+  "webp": "/assets/i/jesse-gardner-portrait.webp",
+  "webpWidth": 1122,
+  "small": "/assets/i/jesse-gardner-portrait-800w.webp"
+ },
  "/assets/i/jesse-gardner.jpg": {
   "width": 960,
   "height": 958,

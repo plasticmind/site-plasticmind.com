@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 392
+tier: kept
+topics: [life]
 ---
 
 To tweet, or not to tweet—that is the question...<!--more-->

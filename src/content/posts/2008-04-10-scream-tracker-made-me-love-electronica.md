@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 674
+tier: kept
+topics: [life]
 ---
 
 I know you’re not supposed to start blog posts with qualifications, but I honestly don’t know how to weave this all together. So, stream of consciousness is my medium of choice tonight.**Beware.**

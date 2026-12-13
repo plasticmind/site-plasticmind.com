@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 182
+tier: archived
+topics: [life]
 ---
 
 Though I disagree with Obama politically on a number of points, I must admit that his speech in Berlin was powerful, nuanced and dealt so passionately with the issues of our world today that I cannot help but think it will be one for the history books:

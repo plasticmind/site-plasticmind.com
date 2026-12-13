@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 385
+tier: kept
+topics: [life]
 ---
 
 On the outskirts of Hudson in southern Columbia County lies a small, county jail. You probably wouldn’t stumble across it unless you were looking for it; it’s tucked back away from the busyness of Route 66 and aside from the standard prison issue razor-wire fence is a rather unexceptional complex. For 12 years now, my father has been going there, leading a Bible study every Tuesday night. He’s had many interesting experiences, and he’s seen a lot of guys come and go.

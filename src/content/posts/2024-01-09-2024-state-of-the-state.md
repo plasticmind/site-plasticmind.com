@@ -10,6 +10,8 @@ categories: ["Design"]
 tags: ["design systems", "new york", "accessibility"]
 meta_description: "New York's 2024 State of the State includes a statewide design system as a key CX priority — and why that matters for residents."
 context: professional
+tier: kept
+topics: [design-systems, accessibility]
 ---
 
 ![New York State 2024 State of the State design system priority](/assets/i/nysds-sots.jpeg)

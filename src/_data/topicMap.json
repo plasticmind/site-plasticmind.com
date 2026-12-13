@@ -1,0 +1,87 @@
+{
+  "_about": "v3 topics. Each post lists its topics in front matter (topics: [primary, ...]). The maps here place a post that has no topics line yet, and give each retired category and tag URL its redirect target. A 'filter' value means the old page becomes a filter on that topic's hub.",
+  "topics": [
+    {
+      "slug": "ai-agents",
+      "name": "AI & agents",
+      "current": true,
+      "description": "Design systems as context for AI agents, and what changes when agents write the code."
+    },
+    {
+      "slug": "accessibility",
+      "name": "Accessibility",
+      "current": true,
+      "description": "Building for everyone: accessibility practice, audits, and digital inclusion in government."
+    },
+    {
+      "slug": "design-systems",
+      "name": "Design systems",
+      "current": true,
+      "description": "Components, tokens, and governance, mostly from building the NYS Design System."
+    },
+    {
+      "slug": "leadership-teams",
+      "name": "Leadership & teams",
+      "current": false,
+      "description": "Product ownership, building teams, mentoring, and the career turns in between."
+    },
+    {
+      "slug": "publishing-platforms",
+      "name": "Publishing & platforms",
+      "current": false,
+      "description": "Blogs, content management systems, search, and social platforms, from Movable Type to Simply Recipes to Fox."
+    },
+    {
+      "slug": "web-craft",
+      "name": "Web craft",
+      "current": false,
+      "description": "Building for the web: code, CSS, performance, design tools, and the occasional deep rabbit hole."
+    },
+    {
+      "slug": "life",
+      "name": "Life",
+      "current": false,
+      "description": "Personal writing since 1999: faith, family, places, people, and the occasional poem."
+    }
+  ],
+  "categories": {
+    "web-development": { "topic": "web-craft" },
+    "technology": { "topic": "web-craft" },
+    "design": { "topic": "design-systems" },
+    "social-media-seo": { "topic": "publishing-platforms" },
+    "personal": { "topic": "life", "filter": "personal" },
+    "faith": { "topic": "life", "filter": "faith" },
+    "journeys": { "topic": "life", "filter": "journeys" },
+    "people": { "topic": "life", "filter": "people" },
+    "writing": { "topic": "life", "filter": "writing" },
+    "culture-politics": { "topic": "life", "filter": "culture-politics" },
+    "memories": { "topic": "life", "filter": "memories" },
+    "mind": { "topic": "life", "filter": "mind" },
+    "miscellany": { "topic": "life", "filter": "miscellany" },
+    "reviews": { "topic": "life", "filter": "reviews" },
+    "music": { "topic": "life", "filter": "music" },
+    "humor": { "topic": "life", "filter": "humor" },
+    "visual": { "topic": "life", "filter": "visual" },
+    "downloads": { "topic": "publishing-platforms" },
+    "plugins": { "topic": "publishing-platforms" },
+    "javascript": { "topic": "web-craft" },
+    "print": { "topic": "web-craft" }
+  },
+  "tags": {
+    "ai": { "topic": "ai-agents" },
+    "accessibility": { "topic": "accessibility" },
+    "design-systems": { "topic": "design-systems" },
+    "cms": { "topic": "publishing-platforms" },
+    "movable-type": { "topic": "publishing-platforms", "filter": "movable-type" },
+    "facebook": { "topic": "publishing-platforms", "filter": "facebook" },
+    "twitter": { "topic": "publishing-platforms", "filter": "twitter" },
+    "google": { "topic": "publishing-platforms", "filter": "google" },
+    "apple": { "topic": "web-craft", "filter": "apple" },
+    "sxsw": { "topic": "web-craft", "filter": "sxsw" },
+    "new-york": { "topic": "design-systems", "filter": "new-york" },
+    "30-day-challenge": { "topic": "life", "filter": "30-day-challenge" },
+    "death": { "topic": "life", "filter": "death" },
+    "engagement": { "topic": "life", "filter": "engagement" },
+    "freewrite": { "topic": "life", "filter": "freewrite" }
+  }
+}

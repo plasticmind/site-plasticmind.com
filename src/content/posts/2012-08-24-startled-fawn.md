@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 706
+tier: archived
+topics: [life]
 ---
 
 I was rewarded with <a href="https://www.flickr.com/photos/plasticmind/7850871468/in/photostream">some</a> <a href="https://www.flickr.com/photos/plasticmind/7850854416/">amazing</a> <a href="https://www.flickr.com/photos/plasticmind/7850607390/">pictures</a>.

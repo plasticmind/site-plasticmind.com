@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 4920
+tier: kept
+topics: [web-craft]
 ---
 
 Many of the sites I work on are at least three layers deep: a content delivery network (like Limelight or Akamai), server level file caching (like the W3 Total Cache plugin for WordPress) and the browser’s cache. Forgetting to clear one of those layers has often resulted in lots of time spent trying to debug a problem that’s already been fixed.

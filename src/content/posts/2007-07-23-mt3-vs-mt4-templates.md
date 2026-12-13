@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 572
+tier: archived
+topics: [publishing-platforms]
 ---
 
 Adam Cleaveland from <a href="https://www.cleavedesign.com/">Cleave Design</a> sent over this question, and I thought it was particularly relevant, especially in light of the new approach Movable Type 4 takes with it's default templates:

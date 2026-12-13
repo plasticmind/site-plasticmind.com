@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 3021
+tier: kept
+topics: [web-craft]
 ---
 
 I’ve had a full-size iPad for a while now, but I always felt like it was just a bit too large. I use a 13” MacBook Air, and the iPad is almost the size of the laptop screen. Since my laptop is so portable, I usually have it nearly everywhere I go; so it often seems redundant to lug around the large iPad. With most scenarios where I might want to use the iPad, it’s just as easy to bring the laptop. So I bought an iPad Mini.

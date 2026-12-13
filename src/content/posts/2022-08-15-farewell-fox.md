@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 841
+tier: featured
+topics: [leadership-teams]
 ---
 
 Friday was my last day at Fox Corporation.

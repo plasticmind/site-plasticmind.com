@@ -10,6 +10,8 @@ categories: ["Personal"]
 tags: []
 meta_description: "On the reality of going 10 months without a paycheck, the facade of success, and what we owe each other in tough times."
 context: personal
+tier: kept
+topics: [life]
 ---
 
 I haven't really talked about this publicly, but after I left my last job, things got really tight before I got a new one. I went 10 months without a paycheck and with very little contracting work. I have a family of 6, and we depleted all our non-retirement savings and used credit cards for bills.

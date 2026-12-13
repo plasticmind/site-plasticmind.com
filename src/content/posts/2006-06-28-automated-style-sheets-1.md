@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 178
+tier: archived
+topics: [publishing-platforms]
 ---
 
 I've always used Movable Type to manage my style sheets. I'm a WebDev Extension junkie, so I typically tweak my CSS there and then copy/paste it into my style sheet template, save and rebuild. I've actually found this to be alot faster and easier (and far more dangerous) than saving it to a local file and ftp'ing it up to the server.

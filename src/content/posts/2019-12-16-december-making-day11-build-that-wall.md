@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 252
+tier: archived
+topics: [life]
 ---
 
 If you've been following along with <a href="/journal/december-making-day5-home-renovation-plans/">my renovation plans</a> for the foyer of our house, you know that I've been doing a lot of  <a href="/journal/december-making-day7-unmaking-wall/">"wall unmaking"</a> lately. For day 11, I finally *made* something instead of just tearing stuff down.

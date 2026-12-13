@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 147
+tier: archived
+topics: [life]
 ---
 
 <img class="mt-image-none" src="/assets/i/company.jpg" alt="company.jpg" width="500" height="300" />

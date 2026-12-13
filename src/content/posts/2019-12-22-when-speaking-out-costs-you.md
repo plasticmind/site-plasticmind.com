@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 303
+tier: kept
+topics: [life]
 ---
 
 You might have seen the news that over <a href="https://www.christianpost.com/news/nearly-200-evangelical-leaders-slam-christianity-today-for-questioning-their-christian-witness.html">200 evangelical leaders have signed a public letter</a> condemning <a href="https://www.christianitytoday.com/ct/2019/december-web-only/trump-should-be-removed-from-office.html">Christianity Today's article</a> that called for the impeachment of Trump.

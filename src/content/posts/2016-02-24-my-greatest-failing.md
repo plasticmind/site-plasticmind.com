@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 591
+tier: featured
+topics: [leadership-teams]
 ---
 
 I do so much, and I love it all.

@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 648
+tier: kept
+topics: [life]
 ---
 
 I took the 4:36p New Jersey Transit express train home today from Penn Station. It was supposed to arrive at 5:50p in Trenton. Instead, I arrived in Trenton just before 8 o’clock.

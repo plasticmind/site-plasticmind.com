@@ -13,6 +13,8 @@ categories: ["Journeys"]
 tags: ["new york"]
 meta_description: "Reflections on leading human-centered design work for New York State and the long road of improving government digital experiences."
 context: professional
+tier: kept
+topics: [leadership-teams]
 ---
 
 For those of you that don't know, I work for the state of New York on a human-centered design team. In plain terms, we try do our best to represent the voice of the resident in the midst of technical, policy, and legal complexity. I'm leading user research, and building out several teams that will help the state build digital interfaces consistently and in a way that's accessible to people with disabilities.

@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 91
+tier: archived
+topics: [life]
 ---
 
 <span class="postbody">Well, I wanted to take just a quick sampling of headlines to explore the bias we find in the media. These are headlines taken from the websites of various media outlets. The question is LEFT, RIGHT or CENTER:</span>

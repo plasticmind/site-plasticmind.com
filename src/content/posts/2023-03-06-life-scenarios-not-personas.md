@@ -10,6 +10,8 @@ categories: ["Design"]
 tags: []
 meta_description: "The federal government's life-scenario modeling project offers a more practical approach to improving customer experience for government services."
 context: professional
+tier: kept
+topics: [design-systems]
 ---
 
 The federal government just released a [modeling project](https://www.performance.gov/cx/projects/) that focuses on life-scenarios instead of personas or archetypes.

@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 371
+tier: archived
+topics: [life]
 ---
 
 Greetings from hot and sticky Bacolod City! Ross informed me yesterday that we're so blessed to have arrived during the cool season. *Cue deadpan stare*

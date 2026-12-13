@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 542
+tier: kept
+topics: [life]
 ---
 
 Yesterday, I asked a simple question on Facebook and Twitter:

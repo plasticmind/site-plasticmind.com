@@ -15,6 +15,8 @@ meta_description: "You can often find a lot of wisdom inside the dung that peopl
 context: personal
 fix: false
 hits: 436
+tier: kept
+topics: [life]
 ---
 
 Maybe its the tone they’re using: they’re coming across condescending, treating you like a child. Maybe you’re suspicious of their motives: they tend to be manipulative or they’re just using you to get what they want. Maybe you just can’t stand the person.

@@ -15,6 +15,8 @@ meta_description: "Some code snippets to give you a nice looking Pinterest overl
 context: professional
 fix: false
 hits: 1693
+tier: archived
+topics: [publishing-platforms]
 ---
 
 I put together a little jQuery snippet for Simply Recipes that gives images in the body of the recipes a nice little Pinterest icon when you hover over them, letting users Pin the recipe using any of the photos from the recipe.

@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 283
+tier: kept
+topics: [life]
 ---
 
 My 6-year-old got a lot of LEGOs for Christmas. I'm not exaggerating... a set of 2000 miscellaneous blocks, several kits, and an army of various characters. And that's not even counting the LEGO sets my other kids got.

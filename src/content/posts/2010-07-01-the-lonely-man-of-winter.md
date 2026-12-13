@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 2465
+tier: kept
+topics: [life]
 ---
 
 **I listened to a song the other day that I’ll probably never hear again. I listened with four people I’d never met before in a place I’d never been and will probably never return to.**

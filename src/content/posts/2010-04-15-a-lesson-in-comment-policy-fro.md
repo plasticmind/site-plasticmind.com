@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 112
+tier: archived
+topics: [publishing-platforms]
 ---
 
 Last year, Gawker Media took a big step in stemming the tide of bad commenters on their media properties by introducing tiered commenting.

@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 55
+tier: archived
+topics: [life]
 ---
 
 Yes, yes.  The dramatic pause.  I'm back though.  And I thought marriage was going to be the great adjustment!  Not so.  Last time I posted I mentioned something of a hard time we were facing.  Seems as though just five days after I started work, I was out a job.  Mr. Manager wouldn't answer the question "why", he just said "it's not working out."  Which is really strange, because the only thing I had been reprimanded for in the week I was there was having "too much energy" and "moving too fast."  Guess it just carried over from everything else I've done.

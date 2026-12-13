@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 176
+tier: archived
+topics: [life]
 ---
 
 Bah.  I should have written this a week ago.  That's what I get for thinking I'd have time for pleasantries after almost a week away from the office.  *whip cracks*  Let's pretend it's last Sunday night and I'm sitting at the San Francisco airport waiting for my plane.  Ugh.  That's so last week.  Here goes anyway.

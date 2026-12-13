@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 465
+tier: kept
+topics: [life]
 ---
 
 **File this under the “wish after the fact that I had taken a photo but too tragic at the moment to get one” category.**

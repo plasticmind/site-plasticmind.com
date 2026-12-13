@@ -15,6 +15,8 @@ meta_description: "Unfortunately, sex has gotten a bad rap in Christian circles.
 context: personal
 fix: false
 hits: 617
+tier: archived
+topics: [life]
 ---
 
 I say unfortunately because God created it and called it pure. In the beginning, God created both the male and the female sexes and made a point of declaring them good; in fact, the very first command that was given to Adam and Eve required intercourse. The word translated as *marriage bed* in Hebrews 13:4 is transliterated *coitus*. Sex within marriage is just as honorable to God and proper as reading your Bible, praying and tithing!

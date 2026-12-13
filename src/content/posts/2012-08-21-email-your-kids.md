@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 450
+tier: kept
+topics: [life]
 ---
 
 Adult life is a mighty oak, creeping skyward, growth in fractions of an inch. But children—**children**! They are sprouts rocketing from the ground, growth so rapid and perceptible that you can literally watch it happen.

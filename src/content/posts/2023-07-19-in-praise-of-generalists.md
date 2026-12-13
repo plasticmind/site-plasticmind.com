@@ -13,6 +13,8 @@ categories: ["Mind"]
 tags: ["design systems"]
 meta_description: "The case for generalists in an age of specialization — bridging disciplines, connecting ideas, and the value of hybrid roles."
 context: professional
+tier: kept
+topics: [design-systems, leadership-teams]
 ---
 
 December 9, 2009 at An Event Apart in San Francisco, Dave Shea stood on stage and declared himself a generalist.

@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 204
+tier: kept
+topics: [life]
 ---
 
 My April 30-day challenge is to <a href="/journal/do-something-new-every-day/">do something new every day</a> and I figured it would be a good idea to capture them all in one place.

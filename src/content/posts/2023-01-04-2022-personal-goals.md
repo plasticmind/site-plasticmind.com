@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 177
+tier: kept
+topics: [life]
 ---
 
 Every year, our family writes down goals for the next year and stashes them into a time capsule (aka a cardboard tube) to be opened the end of the next year.

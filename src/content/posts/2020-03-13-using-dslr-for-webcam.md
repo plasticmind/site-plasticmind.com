@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 8688
+tier: featured
+topics: [web-craft]
 ---
 
 With everyone working from home lately, I thought it might be helpful if I shared a bit about my audio/video setup.

@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 6597
+tier: kept
+topics: [web-craft]
 ---
 
 ### Find Text In Files, List Only Filenames

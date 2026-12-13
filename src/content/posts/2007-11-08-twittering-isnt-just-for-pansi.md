@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 227
+tier: archived
+topics: [publishing-platforms]
 ---
 
 First, kudos to <a href="https://karagraphy.com/">Joy</a> for the reminder that not everyone knows about Twitter.

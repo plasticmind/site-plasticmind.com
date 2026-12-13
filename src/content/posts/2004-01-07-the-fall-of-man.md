@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 128
+tier: archived
+topics: [life]
 ---
 
 My stomach was in frenzy and my dead hands and feet struggled to keep me standing. Sobriety and anger mingled in an intoxicating mixture that had me running madly through the silent crowd, knocking people aside looking for something true.

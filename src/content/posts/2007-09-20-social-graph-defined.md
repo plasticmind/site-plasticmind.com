@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 748
+tier: featured
+topics: [publishing-platforms]
 ---
 
 David Recordon over at Six Apart just published an article called <a href="https://www.sixapart.com/about/news/2007/09/were_opening_th.html">We Are Opening The Social Graph</a>. It explains the company’s goal of using OpenID and some other non-proprietary technologies to help make your “social graph” an open platform.

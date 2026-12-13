@@ -13,6 +13,8 @@ categories: ["Design"]
 tags: ["design systems"]
 meta_description: "Highlights from a discussion on multi-platform design system support, including web components, framework strategies, and cautionary tales."
 context: professional
+tier: featured
+topics: [design-systems]
 ---
 
 "How many platforms does your design system support? Which platforms do you support and how are you overcoming the challenges of doing so?"

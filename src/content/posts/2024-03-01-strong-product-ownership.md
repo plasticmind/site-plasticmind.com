@@ -10,6 +10,8 @@ categories: ["Technology"]
 tags: []
 meta_description: "Why government software projects need strong product ownership by government employees, not risk deflection through vendor contracts."
 context: professional
+tier: kept
+topics: [leadership-teams]
 ---
 
 In government tech, hiring vendors is often seen as a way of deflecting risk. The thinking goes like this: "If the vendor fails, we can fire them or pass off the blame for poor delivery or missed deadlines."

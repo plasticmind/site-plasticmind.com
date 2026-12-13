@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 1844
+tier: kept
+topics: [leadership-teams]
 ---
 
 For nearly a decade, I've had the pleasure of working with Elise Bauer on Simply Recipes. No seriously, I sent over <a href="/assets/i/simplyrecipes-mockup2.jpg">my first mockup for the site</a> 10 years ago, almost to the day.

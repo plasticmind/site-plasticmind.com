@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: true
 hits: 92
+tier: retired
+topics: [life]
 ---
 
 

@@ -15,6 +15,8 @@ meta_description: "My kids put together some spectacular, tooth decay-inducing g
 context: personal
 fix: false
 hits: 328
+tier: kept
+topics: [life]
 ---
 
 One of our favorite traditions of the Christmas season is making gingerbread houses with the children.  Thankfully, they're at the age where their creativity is starting to take shape and it isn't just Mom and Dad building the houses.

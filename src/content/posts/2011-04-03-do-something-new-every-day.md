@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 387
+tier: kept
+topics: [life]
 ---
 
 Since this is my birthday month, I decided to pick a fun challenge: do something new every day for 30 days. Turns out it’s actually harder than you might think to come up with something new every day. I’m only two days in and coming up dry for ideas.

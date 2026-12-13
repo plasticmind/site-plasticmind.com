@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 284
+tier: archived
+topics: [life]
 ---
 
 **Saturday was rough. Sunday was worth it.**

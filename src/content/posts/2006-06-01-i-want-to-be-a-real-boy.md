@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 109
+tier: retired
+topics: [life]
 ---
 
 My mother is the kind of person who haggles at yard sales.  (Quote: "If they don't mark a price, I don't mind talking them down.")  

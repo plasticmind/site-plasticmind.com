@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 254
+tier: archived
+topics: [publishing-platforms]
 ---
 
 Clearly, this new release from Six Apart is monumental. Massive changes to both the interface and the innards make this a drastically new product for them. If you've not yet downloaded it, it doesn't cost you anything.

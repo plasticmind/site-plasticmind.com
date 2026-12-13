@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 405
+tier: kept
+topics: [life]
 ---
 
 When I was a child, I had several things that I kept hidden from my parents.

@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 1636
+tier: archived
+topics: [life]
 ---
 
 There seems to be some correlation between freedom and maturity. It’s irresponsible to give children the same type of freedom that adults have. I wouldn’t give a six-year-old the keys to my car and if he suddenly disappeared from the house, I’d immediately start looking for him. I wouldn’t do the same with a forty-year-old man. He’s an adult, I’d say, and if he wants to go, let him go.

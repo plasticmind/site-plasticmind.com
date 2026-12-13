@@ -15,6 +15,8 @@ meta_description: "Why do we constantly feel the need to tell people we’re bus
 context: personal
 fix: false
 hits: 1330
+tier: kept
+topics: [life]
 ---
 
 How many times have you used “so busy” as an excuse for not getting something done or not emailing someone sooner? Go to your inbox and search for the phrase “so busy” or “totally swamped”. It might surprise you.

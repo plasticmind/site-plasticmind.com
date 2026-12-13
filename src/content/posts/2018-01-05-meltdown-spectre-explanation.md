@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 463
+tier: archived
+topics: [web-craft]
 ---
 
 <p class="p1"><span class="s1">Ars Technica put together <a href="https://arstechnica.com/gadgets/2018/01/meltdown-and-spectre-every-modern-processor-has-unfixable-security-flaws/">a good breakdown</a> of the complexities behind the recent <a href="https://meltdownattack.com/">Meltdown and Spectre vulnerabilities</a> plaguing Intel chips (and possibly others). Here's an overly-simplistic explanation of what's happening:</span>

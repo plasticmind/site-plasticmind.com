@@ -13,6 +13,8 @@ categories: ["Culture & Politics"]
 tags: []
 meta_description: "Reflecting on John Adams' words about political polarization and what truly matters in serious times."
 context: personal
+tier: kept
+topics: [life]
 ---
 
 > "My Friend! you and I have passed our Lives, in Serious Times. I know not whether We have ever Seen any moments more Serious than the present."

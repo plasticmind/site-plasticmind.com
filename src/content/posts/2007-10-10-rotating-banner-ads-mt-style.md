@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 290
+tier: archived
+topics: [publishing-platforms]
 ---
 
 **10/10/2007: Updated for Movable Type 4.x**

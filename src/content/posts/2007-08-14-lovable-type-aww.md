@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 163
+tier: archived
+topics: [publishing-platforms]
 ---
 
 Shiny, happy people will enjoy this Movable Type wallpaper:

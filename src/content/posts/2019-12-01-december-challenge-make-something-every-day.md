@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 130
+tier: kept
+topics: [life]
 ---
 
 I'm back on Facebook after being off for more than a month. I learned quite a bit from the experience.

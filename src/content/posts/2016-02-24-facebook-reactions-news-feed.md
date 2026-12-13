@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 1038
+tier: kept
+topics: [publishing-platforms]
 ---
 
 <p id="b079" class="graf--p graf-after--figure">Facebook Reactions just went live today.

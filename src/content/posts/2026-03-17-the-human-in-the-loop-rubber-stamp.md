@@ -12,6 +12,8 @@ categories: ["Technology"]
 tags: ["ai"]
 meta_description: "When AI accelerates tempo so much there's less time for reflection, human in the loop becomes a rubber stamp."
 context: professional
+tier: kept
+topics: [ai-agents]
 ---
 
 Like everyone, I've been thinking a lot about how and where AI fits into my common workflows. I came across something this morning that made me pause and reflect. It's a [thread](https://www.threads.com/@sakeeb.rahman/post/DV8crQnkQJ_) about how the Pentagon is using an AI-powered targeting system for military strikes. Technically, they have a "human in the loop" requirement, but the reality is:

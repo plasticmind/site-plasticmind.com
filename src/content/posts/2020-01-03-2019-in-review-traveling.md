@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 348
+tier: kept
+topics: [life]
 ---
 
 *This is part two of my year in review series. You can start with my <a href="/journal/2019-in-review-family-homestead/">2019 in Review, Part 1</a> if you'd like.*

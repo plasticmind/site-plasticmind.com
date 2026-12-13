@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 184
+tier: kept
+topics: [life]
 ---
 
 Every year since <a title="Ethan’s First Surgery" href="/journal/ethans-first-surgery/">Ethan’s first cleft palate surgery</a>, we meet with the cleft palate team at Children’s Hospital so they can evaluate his progress. They test his speech and his hearing, measure his face and jaw for abnormal growth, and poke around his mouth to see how his palate is forming and his teeth are coming in.

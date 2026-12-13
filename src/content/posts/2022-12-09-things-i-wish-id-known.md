@@ -10,6 +10,8 @@ categories: ["Journeys"]
 tags: []
 meta_description: "Key lessons from years of solopreneur experience — on audience growth, pricing, pretense, creative bartering, and learning in public."
 context: professional
+tier: kept
+topics: [leadership-teams]
 ---
 
 A friend considering the solopreneur route recently asked me: "Are there any things that you wish you had done sooner or worried less about? And is there one important foundational reflection, action, or experiment that helped you in some meaningful way?"

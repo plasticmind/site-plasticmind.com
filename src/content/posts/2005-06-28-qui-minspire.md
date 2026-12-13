@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 206
+tier: archived
+topics: [life]
 ---
 
 A friend emailed me and asked me who inspired my writing. I thought it a very poignant and 'blog-worthy' question, so I'll venture a response here.

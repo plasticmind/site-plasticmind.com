@@ -15,6 +15,8 @@ meta_description: "This isn't a systematic theology, just a simple breakdown of 
 context: personal
 fix: false
 hits: 43598
+tier: archived
+topics: [life]
 ---
 
 Anyone who’s spent any time on the Internet knows there is a growing sentiment of hatred towards religion. Spend a few moments perusing <a href="https://www.digg.com">Digg</a> or the <a href="https://www.huffingtonpost.com">Huffington Post</a> and you’ll find droves of people decrying the evils of religion, religious thought or faith in general. In fact, one of the most common forms of this criticism is an ad hominem argument that equates Islamic fundamentalism with Christian fundamentalism and then denounces them both. It’s this sort of thinking that I want to address in this journal entry. This is by no means a systematic theology, but it is a simple breakdown of the basic teachings of Jesus, taken from<a href="https://www.biblegateway.com/passage/?search=matthew%205%20-%207&amp;version=47"> his sermon in Matthew 5 through 7</a>.

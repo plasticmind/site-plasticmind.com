@@ -14,6 +14,8 @@ meta_description: "A handy bookmarklet for requesting an archive of a web page b
 context: professional
 fix: false
 hits: 4941
+tier: kept
+topics: [web-craft]
 ---
 
 <a href="https://www.zeldman.com/">Jeffrey Zeldman</a> shared this helpful tip for saving web pages to the <a href="https://archive.org/web/">Internet Archive Wayback Machine</a>:

@@ -15,6 +15,8 @@ meta_description: "Every night, my kids ask me to tell them story about Jason. L
 context: personal
 fix: false
 hits: 320
+tier: kept
+topics: [life]
 ---
 
 Every night at bedtime, my kids ask me to tell them a Jason story. Jason is a boy whose life is filled with adventure. And unlike most made-up stories that parents tell, Jason’s world is filled with the kind of detail and situations, just the right level of real life to make the stories relatable. Most importantly, the stuff Jason deals with is the same kind of stuff a kid would deal with. And he doesn’t always make the best choices.

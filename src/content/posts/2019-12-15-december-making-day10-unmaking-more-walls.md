@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 435
+tier: kept
+topics: [life]
 ---
 
 A few days ago, <a href="/journal/december-making-day7-unmaking-wall/">I tore down a wall</a> between the living room and the foyer as part of <a href="/journal/december-making-day5-home-renovation-plans/">some renovation plans</a> for the foyer of our house. Today, I continued with my "unmaking" making streak and tore down the hallway closet adjacent to the foyer in order to build a new closet facing the entry door and add a walk-in pantry on the backside of the hallway.

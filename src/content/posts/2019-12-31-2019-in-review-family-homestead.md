@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 1183
+tier: kept
+topics: [life]
 ---
 
 It’s been a long time since I wrote a year-end review.

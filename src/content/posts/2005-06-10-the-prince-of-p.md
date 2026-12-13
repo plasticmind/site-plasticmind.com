@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 120
+tier: archived
+topics: [life]
 ---
 
 

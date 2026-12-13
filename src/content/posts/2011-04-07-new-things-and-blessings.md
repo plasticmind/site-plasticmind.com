@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 488
+tier: archived
+topics: [life]
 ---
 
 Last night, we all piled in the car to drive up to my parents house in Troy, NY. Typically, we stop at one of the rest areas along I-87, but I told my wife that just wouldn’t do since I had to fit in something new before the day was out.

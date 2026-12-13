@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 562
+tier: kept
+topics: [life]
 ---
 
 I’ve spent a week now off Facebook. Most likely you didn’t notice and don’t care, but for someone who typically spends hours each day on Facebook sharing original content and attempting to engage in meaningful conversations—it was a bit “cold turkey.” For me, this is one of my primary means of engaging with the world around me, so bailing on it altogether wasn’t just hard, it was… weird.

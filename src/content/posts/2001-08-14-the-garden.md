@@ -16,6 +16,8 @@ fix: false
 hits: 71
 # Short personal post: kept on the site, left out of search results.
 noindex: true
+tier: retired
+topics: [life]
 ---
 
 

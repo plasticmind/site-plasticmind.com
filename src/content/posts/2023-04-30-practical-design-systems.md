@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 92
+tier: featured
+topics: [design-systems]
 ---
 
 After <a href="/journal/farewell-fox/">leaving Fox</a>, I spent a couple of months figuring out what was next. The job had required an intense focus on engineering, which stretched me and dramatically increased my expertise in the area. I felt drained, though. I've still always had a passion for human-centered design, but the realities of the job didn't really allow for much of that.

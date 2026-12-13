@@ -15,6 +15,8 @@ meta_description: "People change, but people often have a hard time dealing with
 context: personal
 fix: false
 hits: 750
+tier: kept
+topics: [life]
 ---
 
 The protagonists in most books are dynamic characters. Who they are at the beginning of the book is typically not who they are at the end. They begin with a certain set of beliefs and assumptions about the world. Throughout the book, those assumptions are challenged, and by the end, they’ve either renounced those beliefs, adjusted them to better fit the realities they’ve experienced, or gained a deeper appreciation for them.

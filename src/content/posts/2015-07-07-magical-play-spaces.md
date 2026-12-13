@@ -15,6 +15,8 @@ meta_description: "The stories we choose to tell and choose to believe are just 
 context: personal
 fix: false
 hits: 612
+tier: kept
+topics: [life]
 ---
 
 <p class="p1"><span class="s1">Most mornings of my childhood, I’d wake up to the smell of cow manure, the sound of a lunatic rooster crowing, the call of the wild. Just down the hill from my house, there was a giant, crudely-built sheet-metal barn that housed tractors and disc plows and hay balers and other large equipment that belonged to the farm next door. I can’t ever remember seeing this equipment being used for farm purposes, but it served well as our playground.</span>

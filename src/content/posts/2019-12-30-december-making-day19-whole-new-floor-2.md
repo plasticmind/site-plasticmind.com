@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 310
+tier: kept
+topics: [life]
 ---
 
 Yesterday, I shared the progress we made on tearing out our old flooring. Today, we start laying the new flooring!  I'll keep things short since it's been a **lot** of work and we're still only halfway finished.

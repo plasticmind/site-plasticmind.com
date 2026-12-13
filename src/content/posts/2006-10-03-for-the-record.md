@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 134
+tier: archived
+topics: [life]
 ---
 
 This should probably go without saying, but I need to say it lest anyone accuse me of not speaking up and being one sided.

@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 11308
+tier: archived
+topics: [life]
 ---
 
 This may come as a surprise, but getting our church’s services broadcast on the Internet was neither difficult nor expensive. Our church didn’t have a budget for video broadcasting, but it was something I really wanted to see happen; we’ve got several people in church who can’t come to the services because of their failing health, and I imagined the joy it would bring them to be able to watch the services live from their own home.

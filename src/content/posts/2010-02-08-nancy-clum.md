@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 267
+tier: kept
+topics: [life]
 ---
 
 ![Nancy Clum](/assets/i/nancy.png)

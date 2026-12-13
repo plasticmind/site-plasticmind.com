@@ -13,6 +13,8 @@ tags: ["design systems", "ai"]
 meta_description: "Using Claude Code to turn a 5-page PDF form into an 8-step web application using components, tokens, and utility classes from the NYS Design System."
 context: professional
 fix: false
+tier: kept
+topics: [ai-agents, design-systems]
 ---
 
 ![A side-by-side comparison of a paper foster-adoptive parent application form from the NYS Office of Children and Family Services and a web-based version of the same form built with the NYS Design System, showing an 8-step application progress bar and radio button options for application type.](/assets/i/pdf-to-web-app.jpg)

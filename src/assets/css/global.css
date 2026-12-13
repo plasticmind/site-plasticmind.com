@@ -538,6 +538,8 @@ hr {
   width: 80px;
   height: 80px;
   border-radius: 50%;
+  object-fit: cover;
+  object-position: 51% 37%;
   margin-bottom: var(--space-lg);
 }
 
@@ -2292,6 +2294,7 @@ html, body {
   height: 180px;
   border-radius: var(--radius-round);
   object-fit: cover;
+  object-position: 51% 37%;
   flex-shrink: 0;
 }
 

@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 1016
+tier: archived
+topics: [publishing-platforms]
 ---
 
 I waste a good deal of my day arguing about colonialism and pronunciation in the <a href="irc://irc.freenode.net/movabletype-talk">#movabletype-talk</a> IRC channel. And when you spend a good deal of time using a piece of software, you want it to fit the way you work. I downloaded <a href="https://colloquy.info/">Colloquy</a>, an IRC client for OS X, a while back, but was never all that impressed with it’s visual styles. You could make some basic changes to the presentation, but I felt like I was using Gaim, locked into ugliness.

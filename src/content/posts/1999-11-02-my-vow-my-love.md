@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 104
+tier: kept
+topics: [life]
 ---
 
 *This is a short story I wrote in college. –Jesse*

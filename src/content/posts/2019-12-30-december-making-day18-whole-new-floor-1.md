@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 687
+tier: kept
+topics: [life]
 ---
 
 Since we bought our house in 2015, we've wanted to replace the flooring on the first floor. The bones of the house were good, but some of the interior cosmetic choices were... well, they just didn't really match our style.

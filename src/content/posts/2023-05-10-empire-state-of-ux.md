@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 224
+tier: featured
+topics: [design-systems]
 ---
 
 Starting this week, I'll be joining New York State's Office of Information Technology Services, tasked with building out a user research team. The team will be focused on improving the usability and accessibility of NYS’s digital services and applications.

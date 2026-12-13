@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 104
+tier: archived
+topics: [life]
 ---
 
 Jessica and I went with about fifteen other people from Grace Bible Fellowship in Redhook, NY to evangelize to a migrant camp of about fifty Spanish workers at a nearby farm.  Before hand we prayed for our trip and were a trifle apprehensive because no one had a solid plan.  The idea was simply to walk around, share the gospel (as best as we could) and let the Spirit lead.  I had brought my guitar, so I sat in the dining room (which consisted of four picnic tables in a concrete block room with a drain in the floor) and played the few Spanish songs I knew and then some from a sheet Pastor Cirone had given me.

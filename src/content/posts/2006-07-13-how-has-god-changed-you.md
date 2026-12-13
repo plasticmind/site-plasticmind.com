@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: true
 hits: 351
+tier: archived
+topics: [life]
 ---
 
 This has been bothering me for weeks now.

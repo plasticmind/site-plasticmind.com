@@ -13,8 +13,8 @@ module.exports = {
         name: "Jesse Gardner",
         jobTitle: "Director, Product Engineering",
         worksFor: "New York State Office of Information Technology Services",
-        image: "/assets/i/jesse-gardner.jpg",
-        bio: "Jesse Gardner is Director, Product Engineering for New York State and manages the NYS Design System. Jesse joined the state as Director, User Research and built its Central Accessibility Team.",
+        image: "/assets/i/jesse-gardner-portrait.jpg",
+        bio: "Jesse Gardner has worked at the intersection of design and engineering since 1999. He's Director, Product Engineering for New York State, where he manages the NYS Design System and works on making design systems something AI agents can use well. He joined the state as Director, User Research and built its Central Accessibility Team.",
         knowsAbout: [
             "Design systems",
             "Web accessibility",

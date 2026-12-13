@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 2954
+tier: featured
+topics: [publishing-platforms, leadership-teams]
 ---
 
 When <a href="https://twitter.com/Brilliantcrank">Greg Storey</a> asked me to help migrate <a href="https://airbagindustries.com/">Airbag Industries</a> off Movable Type to a modern publishing setup, I was over the moon — for a few reasons.

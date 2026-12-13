@@ -13,6 +13,8 @@ categories: ["Journeys"]
 tags: ["new york"]
 meta_description: "The scenery ain't half bad either."
 context: professional
+tier: kept
+topics: [life]
 ---
 
 The scenery ain't half bad either.

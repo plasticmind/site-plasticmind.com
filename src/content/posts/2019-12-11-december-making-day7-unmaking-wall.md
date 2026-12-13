@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 173
+tier: archived
+topics: [life]
 ---
 
 *This is day 7 of <a href="/journal/december-challenge-make-something-every-day/">my 31 days of making</a>.*

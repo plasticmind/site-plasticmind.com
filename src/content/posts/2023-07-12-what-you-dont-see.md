@@ -10,6 +10,8 @@ categories: ["Personal"]
 tags: []
 meta_description: "The response to sharing my story about unemployment — dozens of messages from people struggling in silence."
 context: personal
+tier: kept
+topics: [life]
 ---
 
 ![Reactions to saying it out loud](/assets/i/say-it-out-loud-heart.jpeg)

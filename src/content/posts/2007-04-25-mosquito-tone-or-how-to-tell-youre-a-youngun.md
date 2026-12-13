@@ -15,6 +15,8 @@ meta_description: "Are you still young enough to hear the high frequency mosquit
 context: personal
 fix: true
 hits: 144188
+tier: kept
+topics: [life]
 ---
 
 My friend Karen got me intrigued by a recent blog post in which she describes hearing KFC's strategically placed "mosquito tone" in <a href="https://www.youtube.com/watch?v=KMWqIeb7b6g">one of their recent ads</a>.

@@ -15,6 +15,8 @@ meta_description: "We're thrilled that the fog is lifting from the road ahead."
 context: personal
 fix: false
 hits: 819
+tier: kept
+topics: [life]
 ---
 
 We wanted to be closer to family, but we were also looking to escape suburbia.  Don't get me wrong, it has its charms and conveniences; but both Jess and I grew up in wild places.  Places surrounded by land and woods, large and full of mystery, where you could run out your back door and get lost in another world.  This sense of adventure and exploration was formative for both of us, and we wanted to give that to our children as well.

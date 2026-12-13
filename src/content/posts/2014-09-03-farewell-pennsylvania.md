@@ -15,6 +15,8 @@ meta_description: "The feeling in our home is bittersweet: excited for new horiz
 context: personal
 fix: false
 hits: 558|558
+tier: kept
+topics: [life]
 ---
 
 When we moved to Pennsylvania in 2005, we didn't really have any long-term plans to stay in the area.  Jessica was finishing up her degree and I had just started Plasticmind Design in our tiny apartment.  We ended up at our church, <a title="Oxford Valley Chapel" href="https://oxfordvalleychapel.org">Oxford Valley Chapel</a>, unintentionally. While driving around looking for another church, we passed OVC several times, and decided instead to go there.  We found a welcoming spirit and ultimately ended up serving there for almost a decade.

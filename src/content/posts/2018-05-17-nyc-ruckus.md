@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 821
+tier: kept
+topics: [life]
 ---
 
 I was in the city for the day — came down for a potential client meeting. We were wrapping up around 5:00 pm and noticed the sky getting really dark. I rushed to Penn to catch the 5:47 pm train out of the city, and managed to get in line before boarding started.

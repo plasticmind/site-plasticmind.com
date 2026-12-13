@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 108
+tier: retired
+topics: [life]
 ---
 
 I didn't get to post this yesterday, because yesterday was July 8th, 2006, exactly one year after our wedding day, and I was busy grocery shopping with my wife.&nbsp; (Nothing more romantic than comparing unit prices!)&nbsp; Come to think of it, at this time last year, we were just discovering how small the rooms are in cruise ships.

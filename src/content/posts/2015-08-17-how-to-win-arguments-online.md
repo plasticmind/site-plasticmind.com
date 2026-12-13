@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 517
+tier: kept
+topics: [life]
 ---
 
 Sorry, it’s a trick question. You don’t win arguments online. Sure, you may win a lot of attention, you may win the respect of your peers, you may even rally like-minded people to your cause—but when it comes to what really matters in relationships: talking about things you care about to people you care about… I don’t think you win anything online.

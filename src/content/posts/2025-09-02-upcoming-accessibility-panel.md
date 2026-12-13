@@ -13,6 +13,8 @@ categories: ["Design"]
 tags: ["accessibility", "design systems", "new york"]
 meta_description: "Speaking on an accessibility panel at the New York Digital Government Summit — compliance, automation, PDF accessibility, and design systems."
 context: professional
+tier: kept
+topics: [accessibility, design-systems]
 ---
 
 I'm speaking on an accessibility panel at the upcoming New York Digital Government Summit (Thu 9/18)!

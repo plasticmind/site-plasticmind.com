@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 184
+tier: kept
+topics: [life]
 ---
 
 Within human nature lies the crafty creature of Ignorance. He has stolen truth from many a man with his subtle ways. But the beast claims not only truth as victim; but beauty as well, for truth is beauty. On occasion, this scaly-eyed monster will wake and snatch the ability to appreciate beauty from the eyes and minds of unsuspecting man. The ferocious hunter has taken the lives of many a sensitive soul who at one time pondered and cherished the commonplace, but have since fallen to the ranks of callousness.

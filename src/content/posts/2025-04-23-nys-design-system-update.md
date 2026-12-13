@@ -13,6 +13,8 @@ tags: ["design systems", "accessibility", "new york"]
 meta_description: "An update on the NYS Design System — building consistent, mobile-friendly, and accessible tools for New York State government applications."
 context: professional
 fix: false
+tier: kept
+topics: [design-systems, accessibility]
 ---
 
 ![A framed illustration of the NYS Design System Team as Lego minifigures standing in front of The Egg at Empire State Plaza in Albany, NY.](/assets/i/nysds-team.jpg)

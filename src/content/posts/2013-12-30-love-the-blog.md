@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 565
+tier: kept
+topics: [life]
 ---
 
 Every time I sit down to write, I’ve got this nagging thought that everything I write has to be consumable by the masses. This <a href="/journal/the-journal/">hangs over my head like a cloud</a> and creates a kind of “<a href="/journal/the-urge-to-create-something-meaningful/">publish pressure</a>” that often suffocates good ideas still in infancy.

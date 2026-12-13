@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 229
+tier: kept
+topics: [life]
 ---
 
 Since taking this new job, I’ve been riding the train in to New York City every day; a new experience for someone who has worked out of the house for the last five years. It’s all pretty much ritual: purchasing the tickets, finding the best seats, perfecting the timing of it all.

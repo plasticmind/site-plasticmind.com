@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 511
+tier: kept
+topics: [life]
 ---
 
 I’m so bad at remembering names. I often joke that I married a Jessica just so I could remember her name.  And it’s really unfortunate because I care about people, I love hearing their stories, I love finding out about their lives. I think a lot about all the different people I’ve met, about how they’re doing, about their family, their careers, their struggles. I just really struggle remembering names, so when I see them again, it seems like I could care less.

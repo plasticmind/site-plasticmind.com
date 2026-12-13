@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 483
+tier: archived
+topics: [publishing-platforms]
 ---
 
 *(Thanks for the info, Mr. Dogood.)*

@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 1000
+tier: featured
+topics: [publishing-platforms]
 ---
 
 Several months ago the photos for our recipes disappeared from Google's search result pages:

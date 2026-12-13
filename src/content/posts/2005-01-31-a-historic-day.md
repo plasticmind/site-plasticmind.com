@@ -14,6 +14,8 @@ meta_description:
 context: politics
 fix: false
 hits: 111
+tier: archived
+topics: [life]
 ---
 
 

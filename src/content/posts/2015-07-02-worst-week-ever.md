@@ -15,6 +15,8 @@ meta_description: "Consider this a case in point for Mark Twain’s theory that 
 context: personal
 fix: false
 hits: 209
+tier: kept
+topics: [life]
 ---
 
 <p class="p1">****<span class="s1">My last few posts have been pretty cerebral, so I decided to make this one a bit lighter. And by lighter I mean full of pain and suffering and laughter at the expense of my former self. I’m going to tell you a story about one of the worst weeks I’ve ever had.</span>

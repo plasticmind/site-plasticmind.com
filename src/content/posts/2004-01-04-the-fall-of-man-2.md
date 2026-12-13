@@ -14,6 +14,8 @@ meta_description:
 context: personal
 fix: false
 hits: 79
+tier: archived
+topics: [life]
 ---
 
 *The following is an extremely vivid dream I had this week. I woke in fright and after much consideration, I think the theme of this is 'genuine faith'. There are three parts:*

@@ -14,6 +14,8 @@ tags: ["accessibility", "design systems"]
 meta_description: "A brief accessibility review of americabydesign.gov — landmarks, headings, video backgrounds, and federal compliance requirements."
 context: professional
 fix: false
+tier: featured
+topics: [accessibility, design-systems]
 ---
 
 I ran a brief accessibility review of the new [America by Design](https://americabydesign.gov/) website:

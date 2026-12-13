@@ -12,6 +12,8 @@ categories: ["Design"]
 tags: ["design systems", "new york", "ai"]
 meta_description: "The NYS Design System Playground is an open-source tool for building, presenting, and sharing live design system examples, with version switching and a CLI for bug reproductions."
 context: professional
+tier: featured
+topics: [ai-agents, design-systems]
 ---
 
 Helping people in a large org understand what a design system is is still one of the key challenges behind adoption. That's why we built the [NYS Design System Playground](https://its-hcd.github.io/nysds-playground/). Think of it like Google Slides meets CodePen. Anyone can jump into a CodePen like experience and start playing around with code, only it has the New York State Design System components, tokens, and utilities installed by default. People can see the code, make changes, and watch the results update in realtime.

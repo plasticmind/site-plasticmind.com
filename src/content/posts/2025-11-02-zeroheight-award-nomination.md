@@ -12,6 +12,8 @@ categories: ["Design"]
 tags: ["design systems", "new york"]
 meta_description: "The NYS Design System has been nominated as a finalist in the 2025 Zeroheight Design System Awards in the Innovation category."
 context: professional
+tier: retired
+topics: [design-systems]
 ---
 
 The NYS Design System has been nominated as a finalist in the [2025 Zeroheight Design System Awards](https://awards.zeroheight.com/voting/)! You'll find us in the Award for Innovation category.

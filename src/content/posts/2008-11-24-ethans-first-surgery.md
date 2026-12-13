@@ -15,6 +15,8 @@ meta_description: "A quick update about my son's first cleft palate surgery at C
 context: personal
 fix: false
 hits: 143
+tier: kept
+topics: [life]
 ---
 
 **Update:** We’re home now, resting. Thank you for all your thoughts and prayers.

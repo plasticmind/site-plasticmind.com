@@ -14,6 +14,8 @@ meta_description:
 context: professional
 fix: false
 hits: 287
+tier: featured
+topics: [accessibility, web-craft]
 ---
 
 At South By Southwest this year, I had the privilege of meeting <a href="https://twitter.com/whale">Matthew Smith</a>. I had some very thought provoking conversations with Matthew. One conversation in particular made an impression on me. Matthew told of a project he worked on for his bachelor’s thesis: he went to an art museum dressed as a blind man—sunglasses, walking stick and all. He’d approach someone looking at a work of art and ask them kindly to describe the painting to him. Usually, the initial response was somewhat shallow, so he would continue with more probing questions: “Can you describe the artwork in greater detail?” and “Why do you think the artist painted it that way?”

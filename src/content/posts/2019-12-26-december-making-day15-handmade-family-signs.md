@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 153
+tier: archived
+topics: [life]
 ---
 
 Now that Christmas is finally over, I can share something that Jessica and I made for some of our family members as a Christmas gift.

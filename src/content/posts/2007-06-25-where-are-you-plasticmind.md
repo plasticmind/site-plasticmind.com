@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 109
+tier: kept
+topics: [life]
 ---
 
 Hope the crickets chirping over here at my blog didn't scare anyone off. I caught this little mantis to make sure the crickets don't come 'round again. (Ain't he cute?)

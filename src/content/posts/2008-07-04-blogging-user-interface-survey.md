@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 221
+tier: archived
+topics: [publishing-platforms]
 ---
 
 Decreased Clutter, Increased Productivity

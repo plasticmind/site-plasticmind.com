@@ -12,6 +12,8 @@ categories: ["Design"]
 tags: ["design systems", "ai"]
 meta_description: "Why a well-built design system is critical infrastructure for AI — a talk at Into Design Systems covering tokens, MCP, agents, and more."
 context: professional
+tier: featured
+topics: [ai-agents, design-systems]
 ---
 
 ![Welcome slide of the New York State Design System Figma file with links to a video series, Figma guidance for beginners, and the reference website](/assets/i/nysds-welcome.jpg)

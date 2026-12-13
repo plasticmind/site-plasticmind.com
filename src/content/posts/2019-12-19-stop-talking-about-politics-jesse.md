@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 277
+tier: kept
+topics: [life]
 ---
 
 *Look, I get it.* It wouldn't be the first time someone thought I should (or even told me to) pipe down about politics. But for those of you who have managed to make it this far, here are a few reasons why I feel compelled to speak up:

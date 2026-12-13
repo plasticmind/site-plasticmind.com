@@ -15,6 +15,8 @@ meta_description:
 context: professional
 fix: false
 hits: 883
+tier: archived
+topics: [web-craft]
 ---
 
 The first thing I did in preparation for the redesign was to scour the web for the “magic breakpoints”—the specific widths I should be targeting with the new design. However, the consensus seems to be that the breakpoints you should target with your design are almost entirely dependent on your site’s content and design. Responsive design, like all other design, is about solving specific challenges, and in this case, the primary challenge is figuring out how to fit your content into a fluid viewports while still keeping it useable and compelling.

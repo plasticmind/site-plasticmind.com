@@ -14,6 +14,8 @@ meta_description: "A little tool I built for adding characters (like ✌ and ♬
 context: professional
 fix: false
 hits: 5993
+tier: archived
+topics: [publishing-platforms]
 ---
 
 <img title="" src="/assets/i/20080919-p91e5qeg3grujjhq1gedumm4rx.png" alt="SymbolAssist" />

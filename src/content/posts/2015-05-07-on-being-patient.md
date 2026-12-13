@@ -15,6 +15,8 @@ meta_description:
 context: personal
 fix: false
 hits: 300
+tier: kept
+topics: [life]
 ---
 
 Whenever we’re making decisions, we usually gather up as much information as we can, then we roll it around our heads, we turn it over, we ask more questions. Basically, we try to get everything to form a cohesive structure. Then we act. We make a decision then act. This whole process typically happens really quickly for small decisions, but for the big decisions—taking a job, moving to a new house, starting a business, beginning or ending relationships, changing your entire worldview—the process can take a long time.
