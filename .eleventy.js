@@ -23,7 +23,7 @@ const tagList = require("./src/_11ty/collections/tagList.js");
 const categoryList = require("./src/_11ty/collections/categoryList.js");
 const sitemapHubs = require("./src/_11ty/collections/sitemapHubs.js");
 const topicHubs = require("./src/_11ty/collections/topicHubs.js");
-const { bySlug } = require("./src/_11ty/topics.js");
+const { bySlug, topicMap, hubFor } = require("./src/_11ty/topics.js");
 const entries = require("./src/_11ty/collections/entries.js");
 
 // transforms
@@ -61,6 +61,13 @@ module.exports = (eleventyConfig) => {
 
     // A topic's display name from its slug, as src/_data/topicMap.json defines it.
     eleventyConfig.addFilter("topicName", (slug) => (bySlug.get(slug) || { name: slug }).name);
+
+    // The topic hub an old category or tag now lives on (with its filter),
+    // so links skip the redirect. Falls back to /topics/.
+    eleventyConfig.addFilter("taxonomyHub", (name, kind) => {
+        const map = kind === "category" ? topicMap.categories : topicMap.tags;
+        return hubFor(map[slugify(String(name || ""))], kind) || "/topics/";
+    });
 
     // collections
     eleventyConfig.addCollection("posts", posts);

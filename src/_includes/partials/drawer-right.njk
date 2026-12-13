@@ -28,7 +28,7 @@
     <h2 class="c-drawer-tags__heading">Topics</h2>
     <ul class="c-drawer-tags__list">
       {% for tag in tags %}
-      <li class="c-drawer-tag"><a href="/tags/{{ tag | slugify }}/" rel="tag">#{{ tag }}</a></li>
+      <li class="c-drawer-tag"><a href="{{ tag | taxonomyHub("tag") }}" rel="tag">#{{ tag }}</a></li>
       {% endfor %}
     </ul>
   </nav>

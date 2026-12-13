@@ -43,10 +43,10 @@
     {% if primary_category or tags %}
       <ul class="c-tag-list" aria-label="Post tags">
         {% if primary_category %}
-          <li class="c-tag c-tag--primary"><a href="/category/{{ primary_category | slugify }}/" rel="tag"><span aria-hidden="true">#</span><span class="u-visually-hidden">Category: </span>{{ primary_category | lower }}</a></li>
+          <li class="c-tag c-tag--primary"><a href="{{ primary_category | taxonomyHub("category") }}" rel="tag"><span aria-hidden="true">#</span><span class="u-visually-hidden">Category: </span>{{ primary_category | lower }}</a></li>
         {% endif %}
         {% for tag in tags %}
-          <li class="c-tag"><a href="/tags/{{ tag | slugify }}/" rel="tag"><span aria-hidden="true">#</span><span class="u-visually-hidden">Tag: </span>{{ tag }}</a></li>
+          <li class="c-tag"><a href="{{ tag | taxonomyHub("tag") }}" rel="tag"><span aria-hidden="true">#</span><span class="u-visually-hidden">Tag: </span>{{ tag }}</a></li>
         {% endfor %}
       </ul>
     {% endif %}

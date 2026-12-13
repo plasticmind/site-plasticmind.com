@@ -97,48 +97,15 @@ eleventyExcludeFromCollections: true
 
     <h2 class="c-section__heading">Topics</h2>
 
-    {# Build array of categories with post counts, sorted by count descending #}
-    {% set cats = [] %}
-    {% for category in collections.categoryList %}
-      {% set catCount = 0 %}
-      {% for post in collections.posts %}
-        {% if post.data.primary_category == category.name %}
-          {% set catCount = catCount + 1 %}
-        {% endif %}
-      {% endfor %}
-      {% set catDesc = "" %}
-      {% if categoryDescriptions[category.slug] %}
-        {% set catDesc = categoryDescriptions[category.slug].description %}
-      {% endif %}
-      {% set cats = (cats.push({
-        name: category.name,
-        slug: category.slug,
-        description: catDesc,
-        count: catCount
-      }), cats) %}
-    {% endfor %}
-
-    {# Sort by count descending using a simple bubble sort in Nunjucks #}
-    {% for i in range(0, cats.length) %}
-      {% for j in range(0, cats.length - 1 - i) %}
-        {% if cats[j].count < cats[j + 1].count %}
-          {% set temp = cats[j] %}
-          {% set cats = cats %}
-          {% set _ = cats.splice(j, 2, cats[j + 1], temp) %}
-        {% endif %}
-      {% endfor %}
-    {% endfor %}
-
     <div class="c-topic-grid">
-      {% for cat in cats %}
+      {#- The v3 topics, in topicMap.json order. Milestone 3 redesigns this page. -#}
+      {% for topic in collections.topicHubs %}
         <div class="c-topic-card">
           <h3 class="c-topic-card__name">
-            <a href="/category/{{ cat.slug }}/">{{ cat.name }}</a>
+            <a href="/topics/{{ topic.slug }}/">{{ topic.name }}</a>
           </h3>
-          {% if cat.description %}
-            <p class="c-topic-card__description">{{ cat.description }}</p>
-          {% endif %}
-          <span class="c-topic-card__count">{{ cat.count }} post{% if cat.count != 1 %}s{% endif %}</span>
+          <p class="c-topic-card__description">{{ topic.description }}</p>
+          <span class="c-topic-card__count">{{ topic.posts.length }} post{% if topic.posts.length != 1 %}s{% endif %}</span>
         </div>
       {% endfor %}
     </div>
