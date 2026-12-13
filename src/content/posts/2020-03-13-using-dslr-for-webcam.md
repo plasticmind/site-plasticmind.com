@@ -6,6 +6,7 @@ excerpt:
 subtitle:
 slug: using-dslr-for-webcam
 featured_image_url: /assets/i/post-1.jpg
+focal: [0.49, 0.26]
 alt_text: ""
 primary_category: "Technology"
 categories: ["Technology"]

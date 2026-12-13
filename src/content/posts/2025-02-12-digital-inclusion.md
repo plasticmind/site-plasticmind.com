@@ -6,6 +6,7 @@ excerpt: "Privileged to work with a state that prioritizes making digital govern
 subtitle: "Older adults and digital inclusion in NYC."
 slug: digital-inclusion
 featured_image_url: /assets/i/nyc-accessibility.jpeg
+focal: [0.39, 0.44]
 alt_text: "Accessibility meetup in New York City about older adults and digital inclusion"
 primary_category: "Design"
 categories: ["Design"]

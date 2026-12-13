@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: rogie-king
 featured_image_url: /assets/i/rogieking.png
+focal: [0.61, 0.36]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

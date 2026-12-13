@@ -6,6 +6,7 @@ excerpt:
 subtitle: "The story begins and ends with a Christmas tree."
 slug: my-first-business-venture
 featured_image_url: /assets/i/336941842_8ce5df7cf7_o.jpg
+focal: [0.33, 0.50]
 alt_text: 
 primary_category: "Memories"
 categories: ["Memories"]

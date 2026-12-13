@@ -6,6 +6,7 @@ excerpt:
 subtitle: "After much thought and prayer, our family has decided to move back to Upstate New York."
 slug: farewell-pennsylvania
 featured_image_url: /assets/i/leaves1.jpg
+focal: [0.66, 0.50]
 alt_text: 
 primary_category: "People"
 categories: ["People", "Personal", "Journeys"]

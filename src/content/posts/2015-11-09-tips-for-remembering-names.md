@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: tips-for-remembering-names
 featured_image_url: /assets/i/hello-my-name-is.jpg
+focal: [0.49, 0.25]
 alt_text: 
 primary_category: "Mind"
 categories: ["Mind"]

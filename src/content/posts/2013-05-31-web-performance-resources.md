@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Resources from the 2013 Eat Write Retreat technical panel."
 slug: web-performance-resources
 featured_image_url: /assets/i/nova.jpg
+focal: [0.58, 0.41]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development"]

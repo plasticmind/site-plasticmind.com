@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Unfortunately, sex has gotten a bad rap in Christian circles."
 slug: a-biblical-view-of-sex
 featured_image_url: /assets/i/470371513_3ec797ff3e_b.jpg
+focal: [0.35, 0.50]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal", "Mind", "Faith"]

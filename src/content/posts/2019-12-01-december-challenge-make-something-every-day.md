@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-challenge-make-something-every-day
 featured_image_url: /assets/i/jesse-gardner-2IhPwAm5FVI-unsplash.jpg
+focal: [0.72, 0.34]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

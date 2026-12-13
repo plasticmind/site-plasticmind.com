@@ -6,6 +6,7 @@ excerpt: "I'm joining New York State's Office of Information Technology Services
 subtitle: "Guess what? I'm starting a new job with the state of New York!"
 slug: empire-state-of-ux
 featured_image_url: /assets/i/i-love-ny-1.jpg
+focal: [0.52, 0.41]
 alt_text:
 primary_category: "Journeys"
 categories: ["Journeys"]

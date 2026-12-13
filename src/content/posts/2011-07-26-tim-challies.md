@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: tim-challies
 featured_image_url: /assets/i/challies.jpg
+focal: [0.55, 0.38]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

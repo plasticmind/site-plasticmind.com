@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: the-lonely-man-of-winter
 featured_image_url: /assets/i/sufjan1.jpg
+focal: [0.51, 0.34]
 alt_text: 
 primary_category: "Music"
 categories: ["Music", "Journeys"]

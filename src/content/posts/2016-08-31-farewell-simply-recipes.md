@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Today is my last day at Simply Recipes."
 slug: farewell-simply-recipes
 featured_image_url: /assets/i/farewell-1-1.jpg
+focal: [0.58, 0.76]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

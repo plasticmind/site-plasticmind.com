@@ -6,6 +6,7 @@ excerpt: "As our technologies and systems increase in complexity, there's increa
 subtitle: "Dig wide, not just deep."
 slug: in-praise-of-generalists
 featured_image_url: /assets/i/dave-shea-generalist.jpeg
+focal: [0.38, 0.29]
 alt_text: "Journal sketch from An Event Apart: Dave Shea is a generalist"
 primary_category: "Mind"
 categories: ["Mind"]

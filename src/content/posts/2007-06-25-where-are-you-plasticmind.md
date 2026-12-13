@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: where-are-you-plasticmind
 featured_image_url: /assets/i/664872087_763bd47840_b.jpg
+focal: [0.50, 0.34]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development"]

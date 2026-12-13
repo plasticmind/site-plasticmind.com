@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: facing-death
 featured_image_url: /assets/i/embrace-full.jpg
+focal: [0.53, 0.70]
 alt_text: "photo by Arthur Weill"
 primary_category: "Personal"
 categories: ["Personal"]

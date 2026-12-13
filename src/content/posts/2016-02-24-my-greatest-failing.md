@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: my-greatest-failing
 featured_image_url: /assets/i/IMG_2505.jpg
+focal: [0.65, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

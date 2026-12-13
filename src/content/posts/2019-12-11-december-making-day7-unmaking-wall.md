@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day7-unmaking-wall
 featured_image_url: /assets/i/IMG_6072-scaled.jpg
+focal: [0.20, 0.67]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

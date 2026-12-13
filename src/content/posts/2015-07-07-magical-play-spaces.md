@@ -6,6 +6,7 @@ excerpt:
 subtitle: "The stories we choose to tell and choose to believe are just as powerful now as when we were children."
 slug: magical-play-spaces
 featured_image_url: /assets/i/magical-1-3.jpg
+focal: [0.51, 0.46]
 alt_text: 
 primary_category: "Memories"
 categories: ["Memories"]

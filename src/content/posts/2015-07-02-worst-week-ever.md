@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: worst-week-ever
 featured_image_url: /assets/i/grass-1-2.jpg
+focal: [0.36, 0.50]
 alt_text: 
 primary_category: "Memories"
 categories: ["Memories"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: "I've been blogging on and off for almost fifteen years now, and one of the recurring problems I've struggled with is the stifling thought that what I'm writing had to be meaningful and cohesive. "
 slug: love-the-blog
 featured_image_url: /assets/i/1426001157_a4fa083e65_b.jpg
+focal: [0.58, 0.50]
 alt_text: ""
 primary_category: "Writing"
 categories: ["Writing"]

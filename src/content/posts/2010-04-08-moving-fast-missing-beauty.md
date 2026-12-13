@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: moving-fast-missing-beauty
 featured_image_url: /assets/i/477982551_81c8e3f1d6_b.jpg
+focal: [0.52, 0.50]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development", "Journeys", "Writing"]

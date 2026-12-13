@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Helping Greg Storey get Airbag Industries off Movable Type and onto a better publishing stack."
 slug: airbag-industries
 featured_image_url: /assets/i/2020-03-04-at-10.09-AM.png
+focal: [0.79, 0.44]
 alt_text: ""
 primary_category: "Technology"
 categories: ["Technology"]

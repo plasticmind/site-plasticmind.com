@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Sufjan (Soofyan) Stevens. You either love him or you hate him. Or you're like me and you hated his music right smack dab up to the point when you fell in love with his music."
 slug: majesty-snowbird
 featured_image_url: /assets/i/songbird.jpg
+focal: [0.80, 0.42]
 alt_text: 
 primary_category: "Music"
 categories: ["Music"]

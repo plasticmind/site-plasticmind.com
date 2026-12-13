@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: the-life-of-jason
 featured_image_url: /assets/i/life-of-jason.jpg
+focal: [0.71, 0.24]
 alt_text: ""
 primary_category: "People"
 categories: ["People"]

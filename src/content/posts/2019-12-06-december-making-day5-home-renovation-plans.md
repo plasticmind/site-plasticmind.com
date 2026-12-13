@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day5-home-renovation-plans
 featured_image_url: /assets/i/2019-12-06-at-9.47-PM.png
+focal: [0.52, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

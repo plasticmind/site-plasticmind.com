@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day19-whole-new-floor-2
 featured_image_url: /assets/i/IMG_6598-scaled.jpg
+focal: [0.49, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

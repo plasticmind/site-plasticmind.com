@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: freedom-is-dangerous
 featured_image_url: /assets/i/10407376474_bd1d5eb619_k.jpg
+focal: [0.69, 0.41]
 alt_text: 
 primary_category: "Writing"
 categories: ["Writing"]

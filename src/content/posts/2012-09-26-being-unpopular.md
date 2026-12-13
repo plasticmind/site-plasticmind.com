@@ -6,6 +6,7 @@ excerpt:
 subtitle: "We're hardwired to crave feedback.  We're always looking to improve, to refine, to gauge our words and actions against the response of other human beings."
 slug: being-unpopular
 featured_image_url: /assets/i/unpopular.png
+focal: [0.53, 0.52]
 alt_text: 
 primary_category: "Writing"
 categories: ["Writing"]

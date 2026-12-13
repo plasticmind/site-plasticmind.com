@@ -6,6 +6,7 @@ excerpt:
 subtitle: "When I started this month, I knew this challenge was going to be a difficult one.  I'm not a rabid coffee drinker, but I do partake of it daily with a steady flow of soda throughout the day.  Let's just say it's enough caffeine that I notice when it's gone."
 slug: 30-days-without-caffeine
 featured_image_url: /assets/i/coffee.jpg
+focal: [0.51, 0.43]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

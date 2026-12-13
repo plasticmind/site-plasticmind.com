@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day8-logo-treatment
 featured_image_url: /assets/i/plasticmind-logo.jpg
+focal: [0.49, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

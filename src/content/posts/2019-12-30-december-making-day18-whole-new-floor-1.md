@@ -6,6 +6,7 @@ excerpt:
 subtitle: "My most ambitious making project yet: replacing the flooring in the entire first floor of our house — all 1200 square feet of it."
 slug: december-making-day18-whole-new-floor-1
 featured_image_url: /assets/i/IMG_6555-scaled.jpg
+focal: [0.40, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

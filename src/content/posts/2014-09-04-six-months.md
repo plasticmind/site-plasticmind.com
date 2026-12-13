@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: six-months
 featured_image_url: /assets/i/ethan.jpg
+focal: [0.53, 0.49]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

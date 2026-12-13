@@ -6,6 +6,7 @@ excerpt:
 subtitle: "How do you win an argument online?"
 slug: how-to-win-arguments-online
 featured_image_url: /assets/i/2453736816_074eb0420d_b.jpg
+focal: [0.46, 0.30]
 alt_text: 
 primary_category: "Social Media & SEO"
 categories: ["Social Media & SEO"]

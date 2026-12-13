@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day9-redesigning-plasticmind-com
 featured_image_url: /assets/i/cover-ep1-copy-scaled.jpg
+focal: [0.52, 0.42]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: following-jesus
 featured_image_url: /assets/i/road_edit.jpg
+focal: [0.62, 0.38]
 alt_text: 
 primary_category: "Faith"
 categories: ["Faith"]

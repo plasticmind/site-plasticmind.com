@@ -2,10 +2,10 @@
  * Build a nested structure of post counts by year and month for heatmap display
  *
  * @param {Array} posts - Array of post objects from Eleventy collection
- * @return {Object} { years: [2003..2026], months: [1..12], data: { "2023": { "3": 4, "7": 2 } } }
+ * @return {Object} { years: [1999..2026], months: [1..12], data: { "2023": { "3": 4, "7": 2 } } }
  */
 module.exports = function(posts) {
-    const MIN_YEAR = 2000; // Ignore posts with dates before 2000 (bad data from migration)
+    const MIN_YEAR = 1999; // The first posts are from 1999. Earlier dates are bad data from the migration.
     const data = {};
     let minYear = Infinity;
     let maxYear = -Infinity;

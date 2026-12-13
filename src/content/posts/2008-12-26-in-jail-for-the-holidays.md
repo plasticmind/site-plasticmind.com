@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: in-jail-for-the-holidays
 featured_image_url: /assets/i/jail.jpg
+focal: [0.48, 0.50]
 alt_text: 
 primary_category: "Faith"
 categories: ["Faith"]

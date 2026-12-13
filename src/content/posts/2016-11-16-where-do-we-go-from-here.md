@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: where-do-we-go-from-here
 featured_image_url: /assets/i/reflect.jpg
+focal: [0.68, 0.69]
 alt_text: 
 primary_category: "Culture & Politics"
 categories: ["Culture & Politics"]

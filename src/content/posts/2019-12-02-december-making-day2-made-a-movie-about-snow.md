@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day2-made-a-movie-about-snow
 featured_image_url: /assets/i/IMG_5833-scaled.jpg
+focal: [0.83, 0.33]
 alt_text: "Snowstorm + Stoplight"
 primary_category: "Personal"
 categories: ["Personal"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: "I just began a 6-week sabbatical from my ministry responsibilities at Oxford Valley Chapel.  I've been serving as associate pastor there for over six years, and this time away was much needed, for several reasons. "
 slug: sabbatical
 featured_image_url: /assets/i/harmony.png
+focal: [0.51, 0.53]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

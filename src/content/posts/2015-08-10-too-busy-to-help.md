@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: too-busy-to-help
 featured_image_url: /assets/i/821223231_28018ded2a_b.jpg
+focal: [0.44, 0.50]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

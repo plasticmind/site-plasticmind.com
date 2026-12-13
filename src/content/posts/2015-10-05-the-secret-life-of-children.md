@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: the-secret-life-of-children
 featured_image_url: /assets/i/eye.jpg
+focal: [0.52, 0.54]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

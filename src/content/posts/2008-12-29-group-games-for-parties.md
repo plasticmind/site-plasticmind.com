@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Looking for some crazy fun games to play when you’ve got a bunch of people over? Here are a few time-tested gems from our family’s game trove."
 slug: group-games-for-parties
 featured_image_url: /assets/i/games.jpg
+focal: [0.32, 0.50]
 alt_text: 
 primary_category: "Reviews"
 categories: ["Reviews"]

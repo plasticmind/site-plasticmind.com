@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: smokey-and-the-toxic-fumes
 featured_image_url: /assets/i/QrXgXMhCSouyhU7idq7g_IMG_8402.jpg
+focal: [0.59, 0.57]
 alt_text: 
 primary_category: "Miscellany"
 categories: ["Miscellany"]

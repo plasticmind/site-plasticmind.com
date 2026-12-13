@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: 30-days-without-tv
 featured_image_url: /assets/i/Splintered.png
+focal: [0.58, 0.50]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

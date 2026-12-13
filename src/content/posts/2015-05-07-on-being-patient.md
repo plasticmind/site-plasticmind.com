@@ -6,6 +6,7 @@ excerpt:
 subtitle: "I think it’s important to be patient with people."
 slug: on-being-patient
 featured_image_url: /assets/i/IMG_40811.jpg
+focal: [0.62, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

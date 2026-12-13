@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: death-on-the-tracks
 featured_image_url: /assets/i/death.jpg
+focal: [0.22, 0.53]
 alt_text: 
 primary_category: "Memories"
 categories: ["Memories"]

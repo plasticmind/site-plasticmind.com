@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Last year, when we announced that we were moving from Pennsylvania to Upstate New York, we weren't exactly sure where we were going."
 slug: on-the-move
 featured_image_url: /assets/i/102-dyer-1.jpg
+focal: [0.44, 0.42]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

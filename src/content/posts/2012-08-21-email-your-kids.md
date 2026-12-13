@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Children mark the passing of time.  I've never been as aware of the passing of time as I am now."
 slug: email-your-kids
 featured_image_url: /assets/i/letter.png
+focal: [0.29, 0.50]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

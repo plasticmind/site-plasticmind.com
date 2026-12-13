@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Because I couldn't really call it 'a decade in review.'"
 slug: 2019-in-review-family-homestead
 featured_image_url: /assets/i/fam-1-scaled.jpg
+focal: [0.51, 0.41]
 alt_text: ""
 primary_category: "People"
 categories: ["People"]

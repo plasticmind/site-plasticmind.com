@@ -6,6 +6,7 @@ excerpt:
 subtitle:
 slug: 1-year-of-daily-coworking
 featured_image_url: /assets/i/coworking-1year-copy-scaled.jpg
+focal: [0.32, 0.50]
 alt_text: "a collage of lots of Zoom screenshots"
 primary_category: "People"
 categories: ["People"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day15-handmade-family-signs
 featured_image_url: /assets/i/signs-scaled.jpg
+focal: [0.50, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

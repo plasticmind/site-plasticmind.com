@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: my-alien-abduction
 featured_image_url: /assets/i/2014568741_6d26d1d0b7_b.jpg
+focal: [0.70, 0.28]
 alt_text: 
 primary_category: "Visual"
 categories: ["Visual"]

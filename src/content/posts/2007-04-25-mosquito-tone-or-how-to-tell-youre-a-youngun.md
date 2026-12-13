@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Note: I've been informed that if you're not careful and have your volume up too high, this could damage your speakers.  Consider yourself warned!"
 slug: mosquito-tone-or-how-to-tell-youre-a-youngun
 featured_image_url: /assets/i/skeeter2.png
+focal: [0.56, 0.48]
 alt_text: 
 primary_category: "Music"
 categories: ["Music"]

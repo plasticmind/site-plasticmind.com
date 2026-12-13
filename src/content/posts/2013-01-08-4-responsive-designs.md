@@ -6,6 +6,7 @@ excerpt:
 subtitle: "We've got a Simply Recipes redesign on the horizon, and one of the priorities for this new design will be making it responsive."
 slug: 4-responsive-designs
 featured_image_url: /assets/i/rwd1.jpg
+focal: [0.29, 0.50]
 alt_text: ""
 primary_category: "Design"
 categories: ["Design"]

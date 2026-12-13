@@ -6,6 +6,7 @@ excerpt: "Each year, our family writes goals for the next year and stashes them 
 subtitle:
 slug: 2022-personal-goals
 featured_image_url: /assets/i/IMG_2296.HEIC-scaled.jpg
+focal: [0.33, 0.22]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: 2019-in-review-traveling
 featured_image_url: /assets/i/yosemite-1-2.jpg
+focal: [0.60, 0.35]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

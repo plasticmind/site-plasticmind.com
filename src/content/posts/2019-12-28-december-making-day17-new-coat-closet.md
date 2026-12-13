@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day17-new-coat-closet
 featured_image_url: /assets/i/IMG_6522-scaled.jpg
+focal: [0.59, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: "People change, but people often have a hard time dealing with other people’s change. Is it possible to sustain vibrant relationships through the process?"
 slug: landmarks
 featured_image_url: /assets/i/trail.jpg
+focal: [0.65, 0.50]
 alt_text: 
 primary_category: "Mind"
 categories: ["Mind"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: crush-images
 featured_image_url: /assets/i/crunch1.jpg
+focal: [0.46, 0.81]
 alt_text: ""
 primary_category: "Web Development"
 categories: ["Web Development"]

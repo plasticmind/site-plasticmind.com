@@ -6,6 +6,7 @@ excerpt:
 subtitle: "A few weeks ago, I quietly launched my new design systems consulting company, Practical Design Systems."
 slug: practical-design-systems
 featured_image_url: /assets/i/pds-logo-open-graph.png
+focal: [0.24, 0.42]
 alt_text: "Practical Design Systems logo"
 primary_category: "Miscellany"
 categories: ["Miscellany"]

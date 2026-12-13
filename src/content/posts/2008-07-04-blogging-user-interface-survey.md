@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: blogging-user-interface-survey
 featured_image_url: /assets/i/2488023541_d82a633021_b.jpg
+focal: [0.33, 0.50]
 alt_text: 
 primary_category: "Design"
 categories: ["Design"]

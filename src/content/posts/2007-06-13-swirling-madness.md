@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: swirling-madness
 featured_image_url: /assets/i/542983215_3df9655cfd_b.jpg
+focal: [0.50, 0.51]
 alt_text: 
 primary_category: "Visual"
 categories: ["Visual"]

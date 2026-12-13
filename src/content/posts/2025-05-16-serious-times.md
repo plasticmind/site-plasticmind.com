@@ -6,6 +6,7 @@ excerpt: "John Adams' words about political polarization resonate just as strong
 subtitle: "History doesn't repeat itself, but it sure does seems to rhyme."
 slug: serious-times
 featured_image_url: /assets/i/serious-times.jpeg
+focal: [0.58, 0.53]
 alt_text: "John Adams' letter to Thomas Jefferson about living in serious times"
 primary_category: "Culture & Politics"
 categories: ["Culture & Politics"]

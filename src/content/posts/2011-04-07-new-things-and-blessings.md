@@ -6,6 +6,7 @@ excerpt:
 subtitle: "This month's challenge to do something new every day has been difficult given my busy yet monotonous routine, but I've already found it to be profoundly rewarding."
 slug: new-things-and-blessings
 featured_image_url: /assets/i/877209842_7fc4dd77d3_b.jpg
+focal: [0.35, 0.50]
 alt_text: 
 primary_category: "Journeys"
 categories: ["Journeys"]

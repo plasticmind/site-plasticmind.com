@@ -6,6 +6,7 @@ excerpt:
 subtitle: "A Parable for Social Media Addicts"
 slug: the-big-room
 featured_image_url: /assets/i/room.png
+focal: [0.35, 0.46]
 alt_text: 
 primary_category: "Mind"
 categories: ["Mind"]

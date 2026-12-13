@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: tools-of-the-web-design-trade
 featured_image_url: /assets/i/tools-of-my-trade.png
+focal: [0.51, 0.31]
 alt_text: 
 primary_category: "Design"
 categories: ["Design"]

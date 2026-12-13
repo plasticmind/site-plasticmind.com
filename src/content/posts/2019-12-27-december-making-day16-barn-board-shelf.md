@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day16-barn-board-shelf
 featured_image_url: /assets/i/IMG_6483-scaled.jpg
+focal: [0.61, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

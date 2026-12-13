@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day1-drew-a-snowflake
 featured_image_url: /assets/i/Untitled_Artwork-4-scaled.jpg
+focal: [0.49, 0.50]
 alt_text: "Hand-drawn Snowflake"
 primary_category: "Personal"
 categories: ["Personal"]

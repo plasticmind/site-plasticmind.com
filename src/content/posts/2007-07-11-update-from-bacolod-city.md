@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: update-from-bacolod-city
 featured_image_url: /assets/i/761864586_76b34b87d6_b.jpg
+focal: [0.48, 0.50]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

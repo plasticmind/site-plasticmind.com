@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day5-music-art-processing
 featured_image_url: /assets/i/2019-12-09-at-11.47-PM-scaled.png
+focal: [0.67, 0.67]
 alt_text: "Jesse Gardner screencast"
 primary_category: "Personal"
 categories: ["Personal"]

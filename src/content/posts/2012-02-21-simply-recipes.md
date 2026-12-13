@@ -6,6 +6,7 @@ excerpt:
 subtitle: "The river of life is twisting, unexpected and wild."
 slug: simply-recipes
 featured_image_url: /assets/i/sr.jpg
+focal: [0.13, 0.50]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

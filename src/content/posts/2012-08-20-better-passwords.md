@@ -6,6 +6,7 @@ excerpt:
 subtitle: "No one likes talking about passwords.  No one wants to give away secrets to the bad guys, and no one wants people becoming lemmings and copying their system exactly.  I'm going out on a limb here and making some suggestions that will help you make your passwords more secure.  Don't be a lemming, please."
 slug: better-passwords
 featured_image_url: /assets/i/chain.jpg
+focal: [0.50, 0.51]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development"]

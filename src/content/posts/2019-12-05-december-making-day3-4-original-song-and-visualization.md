@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: december-making-day3-4-original-song-and-visualization
 featured_image_url: /assets/i/frame-001929.png
+focal: [0.47, 0.50]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

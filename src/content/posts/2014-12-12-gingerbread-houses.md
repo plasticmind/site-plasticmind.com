@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: gingerbread-houses
 featured_image_url: /assets/i/gb-8.jpg
+focal: [0.73, 0.39]
 alt_text: ""
 primary_category: "People"
 categories: ["People"]

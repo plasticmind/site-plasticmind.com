@@ -6,6 +6,7 @@ excerpt:
 subtitle: "I woke up before the sunrise this morning and decided to take a walk instead of tossing in bed."
 slug: startled-fawn
 featured_image_url: /assets/i/fawn.jpg
+focal: [0.54, 0.45]
 alt_text: ""
 primary_category: "Visual"
 categories: ["Visual"]

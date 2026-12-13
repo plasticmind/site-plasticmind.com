@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: writing-your-own-autobiography
 featured_image_url: /assets/i/autobiography.png
+focal: [0.50, 0.35]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development"]

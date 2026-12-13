@@ -6,6 +6,7 @@ excerpt: "A rewarding personal experience, tremendous teams, and a bittersweet g
 subtitle:
 slug: farewell-fox
 featured_image_url: /assets/i/IMG_8438-scaled.jpg
+focal: [0.49, 0.59]
 alt_text: "Sunset over Egg Harbor Bay"
 primary_category: "Journeys"
 categories: ["Journeys"]

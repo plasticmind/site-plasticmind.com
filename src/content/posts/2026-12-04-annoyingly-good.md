@@ -6,6 +6,7 @@ excerpt: "Agents using the NYS Design System MCP server hit the same quality mar
 subtitle: "Cost per quality point, and why design system affordances matter for agents."
 slug: annoyingly-good
 featured_image_url: /assets/i/nysds-annoyingly-good.jpg
+focal: [0.22, 0.43]
 alt_text: "Video thumbnail for Wireframe Live showing two people on a video call, with the caption \"Same output, 7x tokens!?\""
 primary_category: "Design"
 categories: ["Design"]

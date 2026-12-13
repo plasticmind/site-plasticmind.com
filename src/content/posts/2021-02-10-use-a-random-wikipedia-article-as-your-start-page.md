@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: use-a-random-wikipedia-article-as-your-start-page
 featured_image_url: /assets/i/Screen-Shot-2021-02-10-at-1.47.58-PM.png
+focal: [0.57, 0.50]
 alt_text: "screen shot of the url"
 primary_category: "Technology"
 categories: ["Technology"]

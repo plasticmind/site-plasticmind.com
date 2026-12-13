@@ -6,6 +6,7 @@ excerpt:
 subtitle: "I use most of these commands on a regular basis, so I thought I'd pass them along in the hope that others find them useful."
 slug: 10-most-useful-shell-commands
 featured_image_url: /assets/i/shell.jpg
+focal: [0.51, 0.42]
 alt_text: ""
 primary_category: "Web Development"
 categories: ["Web Development"]

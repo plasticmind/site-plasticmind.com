@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Using hidden meta tags to pass more appropriate Google images that may not appear on the page."
 slug: giving-google-better-photos
 featured_image_url: /assets/i/better.jpg
+focal: [0.81, 0.54]
 alt_text: ""
 primary_category: "Social Media & SEO"
 categories: ["Social Media & SEO"]

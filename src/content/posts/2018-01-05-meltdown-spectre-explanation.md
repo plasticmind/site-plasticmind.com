@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: meltdown-spectre-explanation
 featured_image_url: /assets/i/2018-01-05-at-5.38-PM.png
+focal: [0.72, 0.44]
 alt_text: ""
 primary_category: "Technology"
 categories: ["Technology"]

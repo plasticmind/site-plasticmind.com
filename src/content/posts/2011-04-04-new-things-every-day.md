@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: new-things-every-day
 featured_image_url: /assets/i/2453368809_384e3d7446_b.jpg
+focal: [0.83, 0.63]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

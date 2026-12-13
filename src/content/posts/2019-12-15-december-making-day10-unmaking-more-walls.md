@@ -6,6 +6,7 @@ excerpt:
 subtitle: "For day 10 of my December making project, I tore down an old hallway closet in order to build a new closet and a walk-in pantry."
 slug: december-making-day10-unmaking-more-walls
 featured_image_url: /assets/i/timelapse-cropped.gif
+focal: [0.77, 0.13]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

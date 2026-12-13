@@ -6,6 +6,7 @@ excerpt: "I didn't give my family and home life the intentionality that I gave m
 subtitle: "A year-end confession."
 slug: second-class-time
 featured_image_url: /assets/i/2022-confessions.jpeg
+focal: [0.35, 0.19]
 alt_text: "Year-end reflections on work-life balance"
 primary_category: "Personal"
 categories: ["Personal"]

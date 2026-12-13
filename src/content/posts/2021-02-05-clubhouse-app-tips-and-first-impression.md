@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: clubhouse-app-tips-and-first-impression
 featured_image_url: /assets/i/Screen-Shot-2021-02-05-at-2.42.14-PM.png
+focal: [0.58, 0.59]
 alt_text: "me holding up a phone with the Clubhouse app on screen"
 primary_category: "Technology"
 categories: ["Technology"]

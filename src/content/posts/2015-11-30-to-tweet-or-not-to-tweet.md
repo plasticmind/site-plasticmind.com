@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: to-tweet-or-not-to-tweet
 featured_image_url: /assets/i/tweet.jpeg
+focal: [0.44, 0.69]
 alt_text: "Photo by Buzac Marius"
 primary_category: "Writing"
 categories: ["Writing"]

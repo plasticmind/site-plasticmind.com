@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: lovable-type-aww
 featured_image_url: /assets/i/1127590370_6379c04677_b.jpg
+focal: [0.74, 0.66]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development"]

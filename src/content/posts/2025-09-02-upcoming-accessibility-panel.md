@@ -6,6 +6,7 @@ excerpt: "I'm speaking on an accessibility panel at the upcoming New York Digita
 subtitle: "Digging into compliance, automation, and design systems with civic tech leaders."
 slug: upcoming-accessibility-panel
 featured_image_url: /assets/i/a11y-panel.jpeg
+focal: [0.24, 0.35]
 alt_text: "Upcoming accessibility panel at the New York Digital Government Summit."
 primary_category: "Design"
 categories: ["Design"]

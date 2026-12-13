@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Why do we constantly feel the need to tell people we’re busy?"
 slug: dont-tell-people-youre-busy
 featured_image_url: /assets/i/346730514_6cfacb197a_o.jpg
+focal: [0.37, 0.50]
 alt_text: 
 primary_category: "Mind"
 categories: ["Mind"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: wordpress-publish-confirmation
 featured_image_url: /assets/i/mollyguard.png
+focal: [0.60, 0.79]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development"]

@@ -6,6 +6,7 @@ excerpt: "The work of improving customer experiences for government services is 
 subtitle: "The work of improving government digital experiences."
 slug: marathon-not-sprint
 featured_image_url: /assets/i/corning-mist.jpeg
+focal: [0.50, 0.61]
 alt_text: "Corning Tower in Albany shrouded in mist"
 primary_category: "Journeys"
 categories: ["Journeys"]

@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: facebook-reactions-news-feed
 featured_image_url: /assets/i/reactions-2.png
+focal: [0.36, 0.43]
 alt_text: 
 primary_category: "Social Media & SEO"
 categories: ["Social Media & SEO"]

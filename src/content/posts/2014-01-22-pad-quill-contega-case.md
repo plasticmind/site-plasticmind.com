@@ -6,6 +6,7 @@ excerpt:
 subtitle: "TL;DR — This is the best iPad case I've ever owned."
 slug: pad-quill-contega-case
 featured_image_url: /assets/i/pad-and-quill-1.jpg
+focal: [0.51, 0.50]
 alt_text: 
 primary_category: "Reviews"
 categories: ["Reviews"]

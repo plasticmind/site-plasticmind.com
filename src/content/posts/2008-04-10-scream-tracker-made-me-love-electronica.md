@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: scream-tracker-made-me-love-electronica
 featured_image_url: /assets/i/st3.png
+focal: [0.47, 0.50]
 alt_text: 
 primary_category: "Music"
 categories: ["Music"]

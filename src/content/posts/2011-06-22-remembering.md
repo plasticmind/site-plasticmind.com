@@ -6,6 +6,7 @@ excerpt:
 subtitle: "I suppose it should come as no surprise to me, but the present seems so much weightier than the past."
 slug: remembering
 featured_image_url: /assets/i/rememberance-20110622-090213.png
+focal: [0.58, 0.42]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

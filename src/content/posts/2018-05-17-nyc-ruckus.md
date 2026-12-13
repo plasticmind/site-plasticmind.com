@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Ok, get some popcorn. Here's my crazy NYC story about a tornado, a rented Mustang, 3 strangers, and a fracas involving a labradoodle and the NYPD."
 slug: nyc-ruckus
 featured_image_url: /assets/i/IMG_3569-2.jpg
+focal: [0.38, 0.50]
 alt_text: ""
 primary_category: "Journeys"
 categories: ["Journeys"]

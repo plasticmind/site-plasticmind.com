@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Hard to imagine that I began my 30 day challenge experiment a full year ago--though, not really.  If there's one thing I've learned in life, it's that time barrels along regardless of how aware you are of its pace.  It's our choice to either mark the passing of time and consider those dearly departed moments or stumble forward into the next moments like zombies."
 slug: looking-back-on-2011
 featured_image_url: /assets/i/reflecting_leaves.png
+focal: [0.25, 0.50]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

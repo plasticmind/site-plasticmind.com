@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Have you ever had someone tell you something that was true, but you write it off because of who it’s coming from or how they’re telling you?"
 slug: spit-the-pits
 featured_image_url: /assets/i/grass-1.jpg
+focal: [0.60, 0.50]
 alt_text: 
 primary_category: "Mind"
 categories: ["Mind"]

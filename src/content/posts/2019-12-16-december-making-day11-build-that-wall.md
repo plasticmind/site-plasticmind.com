@@ -6,6 +6,7 @@ excerpt:
 subtitle: "For day 11, I finally made something instead of just tearing stuff down."
 slug: december-making-day11-build-that-wall
 featured_image_url: /assets/i/IMG_6168-scaled.jpg
+focal: [0.50, 0.52]
 alt_text: ""
 primary_category: "Personal"
 categories: ["Personal"]

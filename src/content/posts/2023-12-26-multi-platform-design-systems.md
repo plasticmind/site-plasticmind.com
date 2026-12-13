@@ -6,6 +6,7 @@ excerpt: "How many platforms does your design system support, and how are you ov
 subtitle: "Highlights from a discussion on The Question with Ben Callahan."
 slug: multi-platform-design-systems
 featured_image_url: /assets/i/question-multi-plaftorm.jpeg
+focal: [0.70, 0.50]
 alt_text: "The Question episode on multi-platform design systems"
 primary_category: "Design"
 categories: ["Design"]

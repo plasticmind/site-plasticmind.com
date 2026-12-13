@@ -6,6 +6,7 @@ excerpt:
 subtitle: "Some code snippets to give you a nice looking Pinterest overlay for your images."
 slug: pinterest-image-overlays
 featured_image_url: /assets/i/pinterest_overlay.png
+focal: [0.53, 0.52]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development", "Social Media & SEO"]

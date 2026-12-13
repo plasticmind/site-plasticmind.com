@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: a-pleasant-even
 featured_image_url: /assets/i/829d24cf.jpg
+focal: [0.51, 0.49]
 alt_text: 
 primary_category: "Personal"
 categories: ["Personal"]

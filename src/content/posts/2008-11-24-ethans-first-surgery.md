@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: ethans-first-surgery
 featured_image_url: /assets/i/3055562481_6b610a267d_o.jpg
+focal: [0.58, 0.30]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

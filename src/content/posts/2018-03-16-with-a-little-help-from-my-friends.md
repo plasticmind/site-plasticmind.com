@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: with-a-little-help-from-my-friends
 featured_image_url: /assets/i/lina-silivanova-570244-unsplash.jpg
+focal: [0.53, 0.27]
 alt_text: 
 primary_category: "People"
 categories: ["People"]

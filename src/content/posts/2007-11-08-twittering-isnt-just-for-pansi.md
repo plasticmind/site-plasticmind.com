@@ -6,6 +6,7 @@ excerpt:
 subtitle: 
 slug: twittering-isnt-just-for-pansi
 featured_image_url: /assets/i/3079284352_d65bc89d2c_b.jpg
+focal: [0.53, 0.22]
 alt_text: 
 primary_category: "Web Development"
 categories: ["Web Development", "Social Media & SEO"]

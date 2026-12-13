@@ -6,6 +6,7 @@ excerpt: "The new americabydesign.gov has real ambitions — but some basic acce
 subtitle: "Big ambitions, but some basics are missing."
 slug: accessibility-review-america-by-design
 featured_image_url: /assets/i/america-by-design.jpg
+focal: [0.35, 0.59]
 alt_text: "A screenshot of the new americabydesign.gov website. An American flag behind the title \"America by Design\" and a description \"President Trump signs the Executive Order to modernize the interfaces that serve everyday citizens.\""
 primary_category: "Design"
 categories: ["Design"]
