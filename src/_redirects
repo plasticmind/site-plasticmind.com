@@ -3,8 +3,8 @@
 # =============================================================================
 # Covers WordPress migration + category/tag consolidation (March 2026).
 # Rules are processed top-to-bottom; first match wins.
-# Without the ! (force) suffix, redirects only fire when no file exists at the
-# requested path — so existing static pages (e.g. /accessibility/) are safe.
+# Cloudflare Pages applies a matching rule even when a file exists at that
+# path, so a rule must never name a page the site builds.
 #
 # IMPORTANT: Cloudflare Pages limits dynamic rules (with * or :splat) to 100.
 # Static rules that appear AFTER a dynamic rule count as dynamic.
@@ -126,7 +126,6 @@
 # -----------------------------------------------------------------------------
 /0s-and-1s/           /category/technology/               301
 /30-day-challenge/    /category/personal/                 301
-/accessibility/       /category/web-development/          301
 /america/             /category/culture-politics/     301
 /announcements/       /category/miscellany/               301
 /app/                 /category/web-development/          301
@@ -214,7 +213,11 @@
 
 /0s-and-1s/*           /journal/:splat   301
 /30-day-challenge/*    /journal/:splat   301
-/accessibility/*       /journal/:splat   301
+# /accessibility/ is the site's accessibility statement, so this WP category
+# uses placeholders, which need a post slug, instead of a splat, which would
+# also match the statement page.
+/accessibility/:slug/  /journal/:slug/   301
+/accessibility/:slug   /journal/:slug/   301
 /america/*             /journal/:splat   301
 /announcements/*       /journal/:splat   301
 /app/*                 /journal/:splat   301
