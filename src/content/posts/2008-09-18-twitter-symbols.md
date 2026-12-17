@@ -29,7 +29,7 @@ As I did, I started to realize a couple of things. First, a huge list of symbols
 ### What’s Inside
 
 
-Here’s the full list of symbols that <a href="https://https://plasticmind.com/toybox/symbolassist/">SymbolAssist</a> puts at your finger’s tip:
+Here’s the full list of symbols that <a href="/labs/symbolassist/">SymbolAssist</a> puts at your finger’s tip:
 
 #### Upside-down Alphabet
 
@@ -82,4 +82,4 @@ Here’s the full list of symbols that <a href="https://https://plasticmind.com/
 
 <div style="font-size: 18px; margin-bottom: 12px;">⑊ ⑉ ⑈ ⑇ ⑆ ⑅ ⑄ ⑃ ⑂ ⑁ ⑀</div>
 
-To get the most out of SymbolAssist, here’s a bookmarklet that will pop open SymbolAssist in a small window. Just drag this to your browser’s bookmark toolbar: <a class="bookmarklet" title="Drag me to your toolbar!">SymbolAssist</a>
+To get the most out of SymbolAssist, here’s a bookmarklet that will pop open SymbolAssist in a small window. Just drag this to your browser’s bookmark toolbar: <a class="bookmarklet" href="javascript:void(window.open('https://plasticmind.com/labs/symbolassist/','symbolassist','width=1000,height=760'))" title="Drag me to your toolbar!">SymbolAssist</a>

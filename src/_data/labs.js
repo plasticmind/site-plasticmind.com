@@ -28,6 +28,19 @@ const ORIGIN = "https://plasticmind.com";
 
 const labs = [
   {
+    slug: "symbolassist",
+    title: "SymbolAssist",
+    kind: "Web app",
+    description:
+      "A categorized Unicode character map. Search by name or code point, then click a symbol to copy it as a character, HTML entity, CSS escape, or JavaScript escape. First built in 2008, rebuilt in 2026.",
+    cta: "Open SymbolAssist",
+    preview: { width: 1600, height: 1000 },
+    tags: ["unicode", "typography", "productivity"],
+    links: [
+      { label: "The 2008 post", url: "/journal/twitter-symbols/" },
+    ],
+  },
+  {
     slug: "inside-elementinternals",
     title: "Inside ElementInternals",
     kind: "Interactive course",

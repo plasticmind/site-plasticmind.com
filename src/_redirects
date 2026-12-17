@@ -188,6 +188,8 @@
 /faithtech/            /        301
 /livestreaming-101/    /        301
 /learning-web-design/  /        301
+/toybox/symbolassist   /labs/symbolassist/   301
+/toybox/symbolassist/  /labs/symbolassist/   301
 
 # WordPress Infrastructure
 /wp-admin/       /   301
