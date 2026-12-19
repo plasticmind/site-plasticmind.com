@@ -28,6 +28,19 @@ const ORIGIN = "https://plasticmind.com";
 
 const labs = [
   {
+    slug: "gradient-lab",
+    title: "Gradient Lab",
+    kind: "Web app",
+    description:
+      "Build grainy, banded gradient compositions from CSS gradients and one SVG noise filter, with no image files. Shape them into pills, columns, circles, or rings, then copy the CSS or download an iPhone or Mac wallpaper. Built with Claude.",
+    cta: "Open Gradient Lab",
+    preview: { width: 1600, height: 1000 },
+    tags: ["css", "generative art", "wallpapers", "open source"],
+    links: [
+      { label: "Source on GitHub", url: "https://github.com/plasticmind/gradient-lab" },
+    ],
+  },
+  {
     slug: "symbolassist",
     title: "SymbolAssist",
     kind: "Web app",
