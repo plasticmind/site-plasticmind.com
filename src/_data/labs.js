@@ -32,7 +32,7 @@ const labs = [
     title: "Polymer",
     kind: "Music lab",
     description:
-      "Live-code electronic music, and watch a wall of 63 small instruments turn every note into moving pictures. It comes with 33 tracks that slowly change as they play, including seven of my old tracker songs. Built on Strudel, and inspired by Switch Angel and Joshua Davis.",
+      "Live-code electronic music, and watch a wall of 63 small instruments turn every note into moving pictures. It comes with more than 25 tracks that slowly change as they play. Built on Strudel, and inspired by Switch Angel and Joshua Davis.",
     cta: "Open the lab",
     preview: { width: 1600, height: 1000 },
     tags: ["music", "generative art", "live coding", "data visualization", "open source"],
