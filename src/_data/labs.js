@@ -37,7 +37,7 @@ const labs = [
     preview: { width: 1600, height: 1000 },
     tags: ["music", "generative art", "live coding", "data visualization", "open source"],
     links: [
-      { label: "Download the source", url: "/labs/polymer/polymer-source.zip" },
+      { label: "Source on GitHub", url: "https://github.com/plasticmind/polymer" },
       { label: "Strudel", url: "https://strudel.cc" },
     ],
   },
